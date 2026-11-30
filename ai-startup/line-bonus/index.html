@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Claudeプラグイン5選 セットアップガイド｜マンツーマンAIスタートアップ登録特典</title>
+<meta name="description" content="動画「Claudeに入れるべきプラグイン5選」で紹介した5つのプラグインの入れ方と注意点をまとめた、公式LINE登録特典のガイドです。">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W02HK1VTYF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-W02HK1VTYF');
+</script>
+<style>
+:root{
+--base:#ffffff; --ink:#22262b; --ink-soft:#3d454e; --sub:#6b7684;
+--accent:#1d4e79; --accent-deep:#0f2f4d; --accent-pale:#eaf1f7;
+--cta:#e8a33d; --cta-ink:#241a00; --line:#e2e7ec; --soft:#f6f8fa;
+--radius:6px;
+--font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+--font-en:"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:var(--font); color:var(--ink); line-height:1.85; background:var(--base); -webkit-font-smoothing:antialiased;}
+.wrap{max-width:820px; margin:0 auto; padding:0 24px;}
+a{color:var(--accent);}
+header.site{border-bottom:1px solid var(--line);}
+header.site .wrap{display:flex; align-items:center; justify-content:space-between; height:64px;}
+.brand .en{font-family:var(--font-en); font-size:10.5px; letter-spacing:.28em; color:var(--accent); font-weight:700;}
+.brand .jp{font-size:15.5px; font-weight:700; color:var(--accent-deep);}
+.hero{padding:64px 0 40px; background:linear-gradient(180deg,#fbfcfd 0%,var(--soft) 100%); border-bottom:1px solid var(--line);}
+.hero .en{font-family:var(--font-en); letter-spacing:.34em; font-size:12px; font-weight:700; color:var(--accent); margin-bottom:18px;}
+.hero h1{font-size:32px; line-height:1.55; font-weight:700; color:var(--accent-deep); margin-bottom:18px;}
+.hero p{font-size:15.5px; color:var(--ink-soft); max-width:640px;}
+section{padding:44px 0 8px;}
+.shead .en{font-family:var(--font-en); letter-spacing:.3em; font-size:11px; font-weight:700; color:var(--accent); margin-bottom:8px;}
+.shead h2{font-size:24px; color:var(--accent-deep); margin-bottom:14px;}
+p.body{font-size:15px; color:var(--ink-soft); margin-bottom:14px;}
+.card{border:1px solid var(--line); border-radius:var(--radius); padding:26px 28px; margin-bottom:20px; background:#fff;}
+.card .rank{font-family:var(--font-en); font-size:12px; letter-spacing:.2em; color:var(--accent); font-weight:700;}
+.card h3{font-size:20px; color:var(--accent-deep); margin:4px 0 6px;}
+.card .tag{display:inline-block; font-size:12px; background:var(--accent-pale); color:var(--accent-deep); border-radius:999px; padding:2px 12px; margin-bottom:12px;}
+.card p{font-size:14.5px; color:var(--ink-soft); margin-bottom:10px;}
+.card h4{font-size:14px; color:var(--accent-deep); margin:14px 0 4px;}
+.card ol, .card ul{font-size:14.5px; color:var(--ink-soft); padding-left:22px; margin-bottom:10px;}
+.card code{background:var(--soft); border:1px solid var(--line); border-radius:4px; padding:1px 7px; font-size:13.5px;}
+.note{font-size:13px; color:var(--sub);}
+.cta-box{background:var(--accent-pale); border-radius:var(--radius); padding:30px 28px; margin:36px 0 56px; text-align:center;}
+.cta-box h2{font-size:21px; color:var(--accent-deep); margin-bottom:10px;}
+.cta-box p{font-size:14.5px; color:var(--ink-soft); margin-bottom:20px;}
+.btn{display:inline-block; background:var(--cta); color:var(--cta-ink); font-weight:700; text-decoration:none; border-radius:999px; padding:14px 32px; font-size:15.5px; box-shadow:0 6px 18px rgba(232,163,61,.35);}
+footer{border-top:1px solid var(--line); padding:26px 0 40px;}
+footer p{font-size:12.5px; color:var(--sub);}
+@media (max-width:640px){ .hero h1{font-size:26px;} .card{padding:22px 20px;} }
+</style>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="brand">
+<div class="en">MAN-TO-MAN AI STARTUP</div>
+<div class="jp">マンツーマンAIスタートアップ</div>
+</div>
+</div>
+</header>
+
+<div class="hero">
+<div class="wrap">
+<div class="en">LINE BONUS GUIDE</div>
+<h1>Claudeプラグイン5選<br>セットアップガイド</h1>
+<p>公式LINEの登録特典です。動画「Claudeに入れるべきプラグイン5選」で紹介した5つのプラグインについて、役割と入れ方、入れる前に知っておきたい注意点をまとめました。前提はClaude Codeが使える環境です。</p>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<div class="shead">
+<div class="en">BEFORE YOU START</div>
+<h2>入れ方の共通手順</h2>
+</div>
+<p class="body">Claude Codeのプラグインは、セッション内で <code>/plugin</code> を実行すると開く画面から管理します。公式マーケットプレイスに並んでいるものはそこから選んで入れるだけです。GitHubで配布されているものは、そのリポジトリをマーケットプレイスとして追加してからインストールします。プロジェクトごとに細かい手順が違うので、最後は各プロジェクトのREADMEの手順に従ってください。うまく入らないときは、Claude Codeを再起動すると読み込まれます。</p>
+<p class="body">おすすめの順番は、まず公式の2つ（5位と4位）です。配布元がはっきりしていて、読み取り中心で安全に試せます。そのうえで、必要に合わせて残りを足してください。</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="shead">
+<div class="en">THE FIVE PLUGINS</div>
+<h2>5つのプラグイン</h2>
+</div>
+
+<div class="card">
+<div class="rank">No.5</div>
+<h3>Claude Security</h3>
+<span class="tag">Anthropic公式</span>
+<p>コードの脆弱性を探すセキュリティスキャナです。見つけた問題は、実際に悪用できるかどうかを検証したうえで、修正パッチまで提案します。「とりあえず警告を並べる」タイプではなく、直し方まで出すのが特徴です。</p>
+<h4>入れ方</h4>
+<ol>
+<li>Claude Codeで <code>/plugin</code> を開く</li>
+<li>公式マーケットプレイスから Claude Security を選んでインストール</li>
+<li>自分のプロジェクトでスキャンを実行する</li>
+</ol>
+<h4>注意点</h4>
+<p>対象は自分が管理しているコードに限ってください。他者のシステムへの診断は、それ自体が問題になることがあります。</p>
+</div>
+
+<div class="card">
+<div class="rank">No.4</div>
+<h3>Claude Code Setup</h3>
+<span class="tag">Anthropic公式</span>
+<p>プロジェクトのコードベースを読み取り、hooks、skills、MCP、subagents、スラッシュコマンドの5カテゴリについて「このプロジェクトにはこれが合う」という自動化の提案を出すプラグインです。読み取り専用で、ファイルを勝手に書き換えることはありません。</p>
+<h4>入れ方</h4>
+<ol>
+<li>Claude Codeで <code>/plugin</code> を開く</li>
+<li>公式マーケットプレイスから Claude Code Setup を選んでインストール</li>
+<li>提案を受け取り、入れたいものだけを自分で有効化する</li>
+</ol>
+<h4>注意点</h4>
+<p>提案はあくまで出発点です。全部を入れる必要はなく、業務で実際に困っている部分に対応するものから試すのがおすすめです。</p>
+</div>
+
+<div class="card">
+<div class="rank">No.3</div>
+<h3>Caveman</h3>
+<span class="tag">トークン節約</span>
+<p>Claudeの返答を極端に短くするプラグインです。前置きや言い回しのムダを落として要点だけにするので、読む時間と出力トークンの両方が減ります。プロジェクト側のベンチマークでは出力トークン約65%減とされています（プロジェクト公称の数値です）。コードやコマンドの正確さはそのまま保つ設計です。</p>
+<h4>入れ方</h4>
+<ol>
+<li>GitHubのリポジトリをマーケットプレイスとして追加し、インストール</li>
+<li>セッション内で <code>/caveman</code> と打つとON、もう一度で通常の返答に戻ります</li>
+</ol>
+<h4>注意点</h4>
+<p>返答が短くなる分、理由や背景の説明も削られます。大事な判断の場面ではOFFにして、通常の説明を受けてください。</p>
+</div>
+
+<div class="card">
+<div class="rank">No.2</div>
+<h3>Superpowers</h3>
+<span class="tag">開発手法スキル集</span>
+<p>開発の進め方そのものをスキルとしてまとめたプラグインです。ブレインストーミング、作業計画、テスト駆動開発（TDD）、コードレビューの流れを自動で回し、Claudeが「一人で作業するエージェント」から「段取りを持った開発チーム」のような動きになります。</p>
+<h4>入れ方</h4>
+<ol>
+<li>GitHubのリポジトリをマーケットプレイスとして追加し、インストール</li>
+<li>開発タスクを依頼すると、計画づくりから流れが始まります</li>
+</ol>
+<h4>注意点</h4>
+<p>段取りが増える分、小さな修正には大げさになることがあります。規模の大きい開発や、失敗したくない変更で使うのが向いています。</p>
+</div>
+
+<div class="card">
+<div class="rank">No.1</div>
+<h3>OmniRoute</h3>
+<span class="tag">AIゲートウェイ／オープンソース</span>
+<p>300以上のAIプロバイダをひとつの窓口につなぐゲートウェイです。各社の無料枠を横断して使えるので、ひとつのサービスの上限に達しても、別の無料枠へ切り替えて作業を続けられます。無料枠の合計は月15億トークン規模とされています（各社の無料枠を合算した公称値です）。</p>
+<h4>入れ方</h4>
+<ol>
+<li>GitHubからプロジェクトを取得し、READMEの手順でセットアップ</li>
+<li>使いたいAIプロバイダのキーを登録する</li>
+<li>Claude Code側の接続先をOmniRouteに向ける</li>
+</ol>
+<h4>注意点</h4>
+<p>無料枠の条件は各社が随時変えます。「無料で無制限」と受け取らず、使うプロバイダごとの現在の条件を確認してください。顧客情報など機密のデータを、素性の確認できないプロバイダ経由で送らないことも大切です。</p>
+</div>
+
+<p class="note">このガイドの数値や機能説明は、各プロジェクトの公開情報に基づきます。仕様は変更されることがあるため、導入時は各プロジェクトの公式ページとREADMEで最新情報を確認してください。</p>
+</div>
+</section>
+
+<div class="wrap">
+<div class="cta-box">
+<h2>プラグインの先は「自社の業務に合わせる」段階です</h2>
+<p>道具を入れること自体は、ゴールではありません。どの業務を、どの順番でAIに任せるかで成果が決まります。マンツーマンAIスタートアップでは、小さな会社の経営者向けに、業務の棚卸しから導入・定着までを1対1で伴走しています。入口は無料相談30分（オンライン）です。</p>
+<a class="btn" href="https://solederlego8-a11y.github.io/ai-startup/#apply">無料相談30分を申し込む</a>
+</div>
+</div>
+
+<footer>
+<div class="wrap">
+<p>マンツーマンAIスタートアップ／運営：Seed Works Japan（個人事業主）<br>
+このページは公式LINE登録特典として配布しています。各プラグインはそれぞれの開発元が提供するもので、当サービスはその動作を保証するものではありません。</p>
+</div>
+</footer>
+</body>
+</html>
