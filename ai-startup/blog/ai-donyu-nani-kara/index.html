@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小さな会社のAI導入、何から始める？ 最初の一歩は「業務の棚卸し」です｜マンツーマンAIスタートアップ</title>
+<meta name="description" content="AI導入はツール選びから始めると失敗しやすくなります。最初にやるべきは、いまの業務を書き出す「業務の棚卸し」です。理由と具体的な進め方（書き出す・重い順に並べる・1件だけ試す）を、小さな会社向けに整理しました。">
+<link rel="canonical" href="https://solederlego8-a11y.github.io/ai-startup/blog/ai-donyu-nani-kara/">
+<meta property="og:title" content="小さな会社のAI導入、何から始める？ 最初の一歩は「業務の棚卸し」です">
+<meta property="og:description" content="AI導入はツール選びから始めない。最初にやるのは、いまの業務を書き出すことです。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://solederlego8-a11y.github.io/ai-startup/blog/ai-donyu-nani-kara/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W02HK1VTYF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-W02HK1VTYF');
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "AI導入には、最初にどれくらいの費用がかかりますか",
+   "acceptedAnswer": {"@type": "Answer", "text": "業務の棚卸し自体にお金はかかりません。紙やスプレッドシートに業務を書き出すだけです。ツールの費用は、棚卸しの結果を見てから必要なものだけを選ぶので、最初から大きな契約をする必要はありません。"}
+  },
+  {
+   "@type": "Question",
+   "name": "ITに詳しい社員がいなくても進められますか",
+   "acceptedAnswer": {"@type": "Answer", "text": "進められます。棚卸しで必要なのは技術の知識ではなく、いまの業務の手順を知っていることです。むしろ「詳しくないから止まっていた」という会社ほど、棚卸しから始めると全体像が見えてきます。"}
+  },
+  {
+   "@type": "Question",
+   "name": "棚卸しにはどれくらいの時間がかかりますか",
+   "acceptedAnswer": {"@type": "Answer", "text": "繰り返し作業の書き出しだけなら、1〜2時間でたたき台ができます。最初から完璧を目指さず、毎週・毎月くり返す作業を思いつく範囲で並べるところからで十分です。"}
+  }
+ ]
+}
+</script>
+<style>
+:root{
+--base:#ffffff; --ink:#22262b; --ink-soft:#3d454e; --sub:#6b7684;
+--accent:#1d4e79; --accent-deep:#0f2f4d; --accent-pale:#eaf1f7;
+--cta:#e8a33d; --cta-ink:#241a00; --line:#e2e7ec; --soft:#f6f8fa;
+--radius:6px;
+--font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+--font-en:"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:var(--font); color:var(--ink); line-height:1.9; background:var(--base); -webkit-font-smoothing:antialiased;}
+.wrap{max-width:760px; margin:0 auto; padding:0 24px;}
+a{color:var(--accent);}
+header.site{border-bottom:1px solid var(--line);}
+header.site .wrap{max-width:920px; display:flex; align-items:center; justify-content:space-between; height:64px;}
+.brand .en{font-family:var(--font-en); font-size:10.5px; letter-spacing:.28em; color:var(--accent); font-weight:700;}
+.brand .jp{font-size:15.5px; font-weight:700; color:var(--accent-deep);}
+nav.gnav{display:flex; gap:22px; align-items:center;}
+nav.gnav a{font-size:13.5px; color:var(--ink-soft); text-decoration:none;}
+nav.gnav a.hcta{border:1px solid var(--accent-deep); color:var(--accent-deep); border-radius:999px; padding:6px 16px; font-weight:600;}
+article{padding:48px 0 8px;}
+article time{font-size:13px; color:var(--sub);}
+article h1{font-size:28px; line-height:1.6; font-weight:700; color:var(--accent-deep); margin:8px 0 22px;}
+article h2{font-size:21px; color:var(--accent-deep); margin:38px 0 12px; padding-left:12px; border-left:4px solid var(--accent);}
+article p{font-size:15.5px; color:var(--ink-soft); margin-bottom:16px;}
+article ol, article ul{font-size:15.5px; color:var(--ink-soft); padding-left:24px; margin-bottom:16px;}
+article li{margin-bottom:8px;}
+.lead-box{background:var(--soft); border:1px solid var(--line); border-radius:var(--radius); padding:20px 24px; margin-bottom:28px;}
+.lead-box p{margin-bottom:0; font-size:15.5px; color:var(--ink);}
+details{border:1px solid var(--line); border-radius:var(--radius); padding:14px 20px; margin-bottom:12px;}
+details summary{font-weight:700; color:var(--accent-deep); cursor:pointer; font-size:15px;}
+details p{margin:10px 0 2px; font-size:14.5px;}
+.cta-box{background:var(--accent-pale); border-radius:var(--radius); padding:30px 28px; margin:40px 0 56px; text-align:center;}
+.cta-box h2{border:none; padding:0; text-align:center; font-size:20px; margin:0 0 10px;}
+.cta-box p{font-size:14.5px; margin-bottom:20px;}
+.btn{display:inline-block; background:var(--cta); color:var(--cta-ink); font-weight:700; text-decoration:none; border-radius:999px; padding:13px 30px; font-size:15px; box-shadow:0 6px 18px rgba(232,163,61,.35); margin:0 6px 10px;}
+.btn.ghost{background:#fff; color:var(--accent-deep); border:1px solid var(--accent-deep); box-shadow:none;}
+footer{border-top:1px solid var(--line); padding:26px 0 40px;}
+footer .wrap{max-width:920px;}
+footer p{font-size:12.5px; color:var(--sub);}
+@media (max-width:640px){ article h1{font-size:24px;} }
+</style>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="brand">
+<div class="en">MAN-TO-MAN AI STARTUP</div>
+<div class="jp">マンツーマンAIスタートアップ</div>
+</div>
+<nav class="gnav">
+<a href="../">ブログ一覧</a>
+<a href="../../">サービス紹介</a>
+<a class="hcta" href="../../#apply">無料相談30分</a>
+</nav>
+</div>
+</header>
+
+<div class="wrap">
+<article>
+<time datetime="2026-11-30">2026年11月30日</time>
+<h1>小さな会社のAI導入、何から始める？ 最初の一歩は「業務の棚卸し」です</h1>
+
+<div class="lead-box">
+<p>結論から書くと、AI導入の最初の一歩はツール選びではありません。いまの業務を書き出す「業務の棚卸し」です。どの作業に、誰が、どれくらいの時間をかけているかが見えると、AIに任せるべき場所が自然に決まります。</p>
+</div>
+
+<h2>なぜツール選びから始めると失敗しやすいのか</h2>
+<p>「ChatGPTを入れたい」「話題のツールを契約した」という話はよく聞きます。ただ、任せたい業務が決まっていない状態でツールを先に選ぶと、使い方を業務の側に合わせるのではなく、ツールの都合に業務を合わせる形になります。結果として、現場では「余計なひと手間が増えた」となり、少しずつ使われなくなります。</p>
+<p>逆に、任せたい業務が先に決まっていれば、ツールは「その業務をこなせるか」だけで選べます。候補も絞られますし、無料の範囲で足りるなら、それで十分という判断もできます。</p>
+
+<h2>棚卸しの進め方（3ステップ）</h2>
+<ol>
+<li><strong>繰り返し作業を書き出す。</strong>毎週・毎月くり返す作業を、思いつく範囲で並べます。請求書の発行、見積の下書き、問い合わせへの返信、議事メモの整理など、「決まった型がある作業」が対象です。</li>
+<li><strong>時間と頻度で、重い順に並べる。</strong>1回あたりの時間×月の回数で、負担の大きい順に並べ替えます。感覚ではなく数字で並べると、優先順位で揉めません。</li>
+<li><strong>一番重い1件だけを、小さく試す。</strong>全部を一度に変えようとしないことです。1件だけを対象に、AIの下書き＋人の確認という形で試し、かかる時間の変化を見ます。</li>
+</ol>
+<p>書き出すときのコツは、手順を細かく書こうとしないことです。「請求書発行：Excelから会計ソフトへ転記、月末に約3時間」という粒度で十分です。細かい手順は、試す段階で詰めます。</p>
+
+<h2>棚卸しをすると見えてくること</h2>
+<p>棚卸しの副産物として、「その作業、本当に必要だったのか」という話が出てきます。AIに任せる以前に、やめる・減らすという選択肢が見えることもあります。また、作業が特定の人に偏っている（属人化している）場所も見えます。AI導入は、その偏りをならすきっかけにもなります。</p>
+<p>もうひとつ大事なのは、効果を測る物差しができることです。「なんとなく楽になった」ではなく、「月3時間かかっていた作業が40分になった」と言えるかどうかで、その後の判断が変わります。</p>
+
+<h2>よくある質問</h2>
+<details>
+<summary>AI導入には、最初にどれくらいの費用がかかりますか</summary>
+<p>業務の棚卸し自体にお金はかかりません。紙やスプレッドシートに業務を書き出すだけです。ツールの費用は、棚卸しの結果を見てから必要なものだけを選ぶので、最初から大きな契約をする必要はありません。</p>
+</details>
+<details>
+<summary>ITに詳しい社員がいなくても進められますか</summary>
+<p>進められます。棚卸しで必要なのは技術の知識ではなく、いまの業務の手順を知っていることです。むしろ「詳しくないから止まっていた」という会社ほど、棚卸しから始めると全体像が見えてきます。</p>
+</details>
+<details>
+<summary>棚卸しにはどれくらいの時間がかかりますか</summary>
+<p>繰り返し作業の書き出しだけなら、1〜2時間でたたき台ができます。最初から完璧を目指さず、毎週・毎月くり返す作業を思いつく範囲で並べるところからで十分です。</p>
+</details>
+
+<div class="cta-box">
+<h2>棚卸しを一緒にやる無料相談</h2>
+<p>マンツーマンAIスタートアップの無料相談（30分・オンライン）では、いまの業務を聞きながら棚卸しのたたき台を作り、どこから始めるのがよさそうかを整理します。相談だけで終わっても構いません。</p>
+<a class="btn" href="https://calendar.app.google/JoQnLLhF2D88CKGD9" target="_blank" rel="noopener">無料相談の日程を選ぶ</a>
+<a class="btn ghost" href="https://lin.ee/qI0fzfv" target="_blank" rel="noopener">公式LINEで相談する</a>
+</div>
+
+</article>
+</div>
+
+<footer>
+<div class="wrap">
+<p>マンツーマンAIスタートアップ／運営：Seed Works Japan（個人事業主）<br>
+<a href="../">ブログ一覧へ</a>｜<a href="../../">サービス紹介ページへ</a></p>
+</div>
+</footer>
+</body>
+</html>

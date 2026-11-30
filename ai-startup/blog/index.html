@@ -1,18 +1,15 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta name="robots" content="noindex">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>コラム｜マンツーマンAIスタートアップ（小さな会社のAI導入を考える）</title>
-<meta name="description" content="小さな会社の経営者向けコラム。AI導入の進め方、業務の棚卸し、小さな自動化の始め方と定着のコツを、専門用語を避けて具体的に解説します。マンツーマンAIスタートアップ（月額198,000円・定員5社・無料相談30分）編集部。">
+<title>ブログ｜マンツーマンAIスタートアップ（小さな会社のAI導入ノート）</title>
+<meta name="description" content="小さな会社の経営者・個人事業主のためのAI導入ノート。何から始めるか、なぜ社内で使われないか、会社で使うときのルールなど、導入の現場でつまずく点を順番に整理します。">
 <link rel="canonical" href="https://solederlego8-a11y.github.io/ai-startup/blog/">
-<meta property="og:title" content="コラム｜マンツーマンAIスタートアップ">
-<meta property="og:description" content="小さな会社の経営者向けに、AI導入の進め方を平易で具体的に解説するコラム一覧です。">
-<meta property="og:url" content="https://solederlego8-a11y.github.io/ai-startup/blog/">
+<meta property="og:title" content="ブログ｜マンツーマンAIスタートアップ">
+<meta property="og:description" content="小さな会社の経営者・個人事業主のためのAI導入ノート。">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="ja_JP">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="https://solederlego8-a11y.github.io/ai-startup/blog/">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-W02HK1VTYF"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -21,77 +18,101 @@ gtag('js', new Date());
 gtag('config', 'G-W02HK1VTYF');
 </script>
 <style>
-:root{--base:#ffffff;--ink:#22262b;--ink-soft:#3d454e;--sub:#6b7684;--accent:#1d4e79;--accent-deep:#0f2f4d;--accent-pale:#eaf1f7;--cta:#e8a33d;--cta-ink:#241a00;--line:#e2e7ec;--soft:#f6f8fa;--radius:6px;--font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;--font-en:"Helvetica Neue",Arial,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--font);color:var(--ink);line-height:1.85;background:var(--base);-webkit-font-smoothing:antialiased}
-.wrap{max-width:920px;margin:0 auto;padding:0 24px}
-a{color:var(--accent)}
-header.site{border-bottom:1px solid var(--line);background:#fff}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;flex-wrap:wrap;gap:8px}
-.brand{line-height:1.3;text-decoration:none}
-.brand .en{font-family:var(--font-en);font-size:10.5px;letter-spacing:.28em;color:var(--accent);font-weight:700;display:block}
-.brand .jp{font-size:15.5px;font-weight:700;color:var(--accent-deep)}
-nav.gnav{display:flex;gap:20px;align-items:center}
-nav.gnav a{font-size:13.5px;color:var(--ink-soft);text-decoration:none}
-.btn{display:inline-block;background:var(--cta);color:var(--cta-ink);font-weight:700;text-decoration:none;border-radius:999px;padding:13px 30px;font-size:15px}
-main{padding:48px 0 64px}
-.eyebrow{font-family:var(--font-en);letter-spacing:.3em;font-size:11px;font-weight:700;color:var(--accent);margin-bottom:14px}
-h1{font-size:30px;line-height:1.5;color:var(--accent-deep);margin-bottom:16px}
-.lead{color:var(--ink-soft);max-width:680px;margin-bottom:36px}
-.conclusion{background:var(--accent-pale);border-radius:var(--radius);padding:18px 20px;margin-bottom:36px}
-.conclusion strong{color:var(--accent-deep)}
-.card{border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:20px;background:#fff}
-.card h2{font-size:20px;color:var(--accent-deep);margin-bottom:8px}
-.card h2 a{color:var(--accent-deep);text-decoration:none}
-.card p{color:var(--ink-soft);font-size:15px}
-.card .meta{font-size:12.5px;color:var(--sub);margin-bottom:8px}
-.cta-box{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:28px;margin-top:40px;text-align:center}
-.cta-box h2{font-size:20px;color:var(--accent-deep);margin-bottom:10px}
-.cta-box p{color:var(--ink-soft);font-size:14.5px;margin-bottom:18px}
-footer{border-top:1px solid var(--line);padding:24px 0;font-size:12.5px;color:var(--sub)}
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "コラム｜マンツーマンAIスタートアップ",
-  "description": "小さな会社の経営者向けに、AI導入の進め方を平易で具体的に解説するコラム一覧です。",
-  "url": "https://solederlego8-a11y.github.io/ai-startup/blog/",
-  "inLanguage": "ja",
-  "publisher": { "@type": "Organization", "name": "編集部" },
-  "mainEntity": {
-    "@type": "ItemList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "url": "https://solederlego8-a11y.github.io/ai-startup/blog/ai-dounyu-saisho-no-90nichi.html", "name": "小さな会社のAI導入、最初の90日でやること" }
-    ]
-  }
+:root{
+--base:#ffffff; --ink:#22262b; --ink-soft:#3d454e; --sub:#6b7684;
+--accent:#1d4e79; --accent-deep:#0f2f4d; --accent-pale:#eaf1f7;
+--cta:#e8a33d; --cta-ink:#241a00; --line:#e2e7ec; --soft:#f6f8fa;
+--radius:6px;
+--font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+--font-en:"Helvetica Neue",Arial,sans-serif;
 }
-</script>
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:var(--font); color:var(--ink); line-height:1.85; background:var(--base); -webkit-font-smoothing:antialiased;}
+.wrap{max-width:820px; margin:0 auto; padding:0 24px;}
+a{color:var(--accent);}
+header.site{border-bottom:1px solid var(--line);}
+header.site .wrap{display:flex; align-items:center; justify-content:space-between; height:64px; max-width:920px;}
+.brand .en{font-family:var(--font-en); font-size:10.5px; letter-spacing:.28em; color:var(--accent); font-weight:700;}
+.brand .jp{font-size:15.5px; font-weight:700; color:var(--accent-deep);}
+nav.gnav{display:flex; gap:22px; align-items:center;}
+nav.gnav a{font-size:13.5px; color:var(--ink-soft); text-decoration:none;}
+nav.gnav a.hcta{border:1px solid var(--accent-deep); color:var(--accent-deep); border-radius:999px; padding:6px 16px; font-weight:600;}
+.hero{padding:56px 0 30px;}
+.hero .en{font-family:var(--font-en); letter-spacing:.34em; font-size:12px; font-weight:700; color:var(--accent); margin-bottom:16px;}
+.hero h1{font-size:30px; line-height:1.55; font-weight:700; color:var(--accent-deep); margin-bottom:14px;}
+.hero p{font-size:15px; color:var(--ink-soft); max-width:640px;}
+.post{border:1px solid var(--line); border-radius:var(--radius); padding:24px 26px; margin-bottom:18px;}
+.post time{font-size:12.5px; color:var(--sub);}
+.post h2{font-size:19px; line-height:1.6; margin:4px 0 8px;}
+.post h2 a{color:var(--accent-deep); text-decoration:none;}
+.post h2 a:hover{text-decoration:underline;}
+.post p{font-size:14px; color:var(--ink-soft);}
+.cta-box{background:var(--accent-pale); border-radius:var(--radius); padding:30px 28px; margin:40px 0 56px; text-align:center;}
+.cta-box h2{font-size:20px; color:var(--accent-deep); margin-bottom:10px;}
+.cta-box p{font-size:14.5px; color:var(--ink-soft); margin-bottom:20px;}
+.btn{display:inline-block; background:var(--cta); color:var(--cta-ink); font-weight:700; text-decoration:none; border-radius:999px; padding:13px 30px; font-size:15px; box-shadow:0 6px 18px rgba(232,163,61,.35); margin:0 6px 10px;}
+.btn.ghost{background:#fff; color:var(--accent-deep); border:1px solid var(--accent-deep); box-shadow:none;}
+footer{border-top:1px solid var(--line); padding:26px 0 40px;}
+footer p{font-size:12.5px; color:var(--sub);}
+@media (max-width:640px){ .hero h1{font-size:25px;} .post{padding:20px;} }
+</style>
 </head>
 <body>
-<header class="site"><div class="wrap">
-<a class="brand" href="../index.html"><span class="en">MAN-TO-MAN AI STARTUP</span><span class="jp">マンツーマンAIスタートアップ</span></a>
-<nav class="gnav"><a href="../index.html">サービス紹介</a><a href="./">コラム</a><a href="../index.html#apply">無料相談30分</a></nav>
-</div></header>
-<main><div class="wrap">
-<p class="eyebrow">COLUMN</p>
-<h1>コラム｜小さな会社のAI導入を、順番に考える</h1>
-<p class="lead">結論から言うと、AI導入でつまずく原因の多くは、道具の選び方ではなく「順番」です。このコラムでは、小さな会社の経営者・個人事業主の方に向けて、業務の棚卸しから小さな自動化、現場への定着までを、専門用語を避けて具体的に解説します。</p>
-<div class="conclusion"><strong>読み方：</strong>まずは最初の1本「最初の90日でやること」からお読みください。全体の流れがつかめたら、ご自身の会社の手作業に置き換えて考えてみてください。</div>
+<header class="site">
+<div class="wrap">
+<div class="brand">
+<div class="en">MAN-TO-MAN AI STARTUP</div>
+<div class="jp">マンツーマンAIスタートアップ</div>
+</div>
+<nav class="gnav">
+<a href="../">サービス紹介</a>
+<a class="hcta" href="../#apply">無料相談30分</a>
+</nav>
+</div>
+</header>
 
-<article class="card">
-<p class="meta">2026年11月17日｜編集部</p>
-<h2><a href="ai-dounyu-saisho-no-90nichi.html">小さな会社のAI導入、最初の90日でやること</a></h2>
-<p>最初の90日は、大きなシステムを入れる期間ではありません。1〜30日で業務を棚卸しし、31〜60日で小さな自動化を1つ試し、61〜90日で使い方を決めて定着させる。この順番と、各期間でやることを具体的にまとめました。</p>
-<p><a href="ai-dounyu-saisho-no-90nichi.html">記事を読む →</a></p>
+<div class="hero">
+<div class="wrap">
+<div class="en">BLOG</div>
+<h1>小さな会社のAI導入ノート</h1>
+<p>AIを会社に入れようとすると、たいてい「何から始めるか」で止まります。このブログでは、導入の順番と、現場でつまずきやすい点を整理します。道具の紹介ではなく、進め方の話です。</p>
+</div>
+</div>
+
+<div class="wrap">
+
+<article class="post">
+<time datetime="2026-11-30">2026年11月30日</time>
+<h2><a href="ai-donyu-nani-kara/">小さな会社のAI導入、何から始める？ 最初の一歩は「業務の棚卸し」です</a></h2>
+<p>AI導入の相談で一番多いのが「どのツールを入れればいいか」という質問です。ただ、順番は逆で、ツール選びは最後です。最初にやるのは、いまの業務を書き出すこと。その理由と、棚卸しの具体的な進め方をまとめました。</p>
+</article>
+
+<article class="post">
+<time datetime="2026-11-30">2026年11月30日</time>
+<h2><a href="ai-ga-tsukawarenai/">AIツールを入れたのに社内で使われない、よくある3つの理由</a></h2>
+<p>アカウントを配ったのに誰も使っていない。そういう会社は少なくありません。原因はツールの性能ではなく、置き場所と決め事のほうにあることがほとんどです。よくある3つの理由と、それぞれの直し方です。</p>
+</article>
+
+<article class="post">
+<time datetime="2026-11-30">2026年11月30日</time>
+<h2><a href="chatgpt-kaisha-rule/">ChatGPTを会社で使い始める前に決めておく3つのルール</a></h2>
+<p>「使っていいのか分からないから、なんとなく禁止」か「個人が勝手に使っている」か。どちらかに寄っている会社が多い印象です。始める前に決めておくと後が楽になる、最低限の3つのルールをまとめました。</p>
 </article>
 
 <div class="cta-box">
-<h2>自社の場合はどうなるか、30分で一緒に整理します</h2>
-<p>マンツーマンAIスタートアップは、小さな会社の経営者向けに、業務の棚卸しからAI導入、自動化、定着までを1対1で伴走するサービスです。月額198,000円、定員5社。入口は無料相談30分です。相談したからといって、契約を急かすことはありません。</p>
-<a class="btn" href="../index.html#apply">無料相談30分に申し込む</a>
+<h2>自社の場合はどう進めるか、30分で整理します</h2>
+<p>記事の内容は一般論です。実際の進め方は会社ごとに違います。無料相談（30分・オンライン）では、いまの業務を聞きながら、どこから始めるのがよさそうかを一緒に整理します。</p>
+<a class="btn" href="https://calendar.app.google/JoQnLLhF2D88CKGD9" target="_blank" rel="noopener">無料相談の日程を選ぶ</a>
+<a class="btn ghost" href="https://lin.ee/qI0fzfv" target="_blank" rel="noopener">公式LINEで相談する</a>
 </div>
-</div></main>
-<footer><div class="wrap"><p>運営：編集部｜<a href="../index.html">マンツーマンAIスタートアップ（サービス紹介）</a></p></div></footer>
+
+</div>
+
+<footer>
+<div class="wrap">
+<p>マンツーマンAIスタートアップ／運営：Seed Works Japan（個人事業主）<br>
+<a href="../">サービス紹介ページへ</a></p>
+</div>
+</footer>
 </body>
 </html>

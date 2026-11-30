@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChatGPTを会社で使い始める前に決めておく3つのルール｜マンツーマンAIスタートアップ</title>
+<meta name="description" content="会社でChatGPTなどの生成AIを使い始める前に決めておく最低限のルールは3つです。入れてはいけない情報、下書きと確定の線引き、使うツールを決めること。禁止するより先に決め事を作る進め方を整理しました。">
+<link rel="canonical" href="https://solederlego8-a11y.github.io/ai-startup/blog/chatgpt-kaisha-rule/">
+<meta property="og:title" content="ChatGPTを会社で使い始める前に決めておく3つのルール">
+<meta property="og:description" content="禁止より先に決め事を。「入れない情報」「下書きと確定の線引き」「使うツールを決める」の3つです。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://solederlego8-a11y.github.io/ai-startup/blog/chatgpt-kaisha-rule/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W02HK1VTYF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-W02HK1VTYF');
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "無料版のChatGPTを会社で使っても大丈夫ですか",
+   "acceptedAnswer": {"@type": "Answer", "text": "ツールの良し悪しより先に、入れる情報のルールが決まっているかが大事です。無料版・有料版を問わず、顧客の個人情報や未公開の数値は入れない、という線引きがあれば、多くの下書き作業には使えます。プランごとのデータの扱いは変わることがあるので、契約前に各サービスの公式の説明を確認してください。"}
+  },
+  {
+   "@type": "Question",
+   "name": "ルールは文書にしたほうがいいですか",
+   "acceptedAnswer": {"@type": "Answer", "text": "はい。A4で1枚でも構いません。「入れない情報」「確認してから送る場面」「使うツール」の3点を書いて全員が見られる場所に置くことで、判断が人によってぶれなくなります。"}
+  },
+  {
+   "@type": "Question",
+   "name": "取引先から生成AIの利用について確認書が来たらどうすればいいですか",
+   "acceptedAnswer": {"@type": "Answer", "text": "まず、自社で決めたルールと実際の使い方をそのまま答えられる状態にしておくことです。ルールが文書になっていれば、確認書への回答もぶれません。回答の書き方に迷う場合は、使い方の棚卸しから一緒に整理できます。"}
+  }
+ ]
+}
+</script>
+<style>
+:root{
+--base:#ffffff; --ink:#22262b; --ink-soft:#3d454e; --sub:#6b7684;
+--accent:#1d4e79; --accent-deep:#0f2f4d; --accent-pale:#eaf1f7;
+--cta:#e8a33d; --cta-ink:#241a00; --line:#e2e7ec; --soft:#f6f8fa;
+--radius:6px;
+--font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+--font-en:"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:var(--font); color:var(--ink); line-height:1.9; background:var(--base); -webkit-font-smoothing:antialiased;}
+.wrap{max-width:760px; margin:0 auto; padding:0 24px;}
+a{color:var(--accent);}
+header.site{border-bottom:1px solid var(--line);}
+header.site .wrap{max-width:920px; display:flex; align-items:center; justify-content:space-between; height:64px;}
+.brand .en{font-family:var(--font-en); font-size:10.5px; letter-spacing:.28em; color:var(--accent); font-weight:700;}
+.brand .jp{font-size:15.5px; font-weight:700; color:var(--accent-deep);}
+nav.gnav{display:flex; gap:22px; align-items:center;}
+nav.gnav a{font-size:13.5px; color:var(--ink-soft); text-decoration:none;}
+nav.gnav a.hcta{border:1px solid var(--accent-deep); color:var(--accent-deep); border-radius:999px; padding:6px 16px; font-weight:600;}
+article{padding:48px 0 8px;}
+article time{font-size:13px; color:var(--sub);}
+article h1{font-size:28px; line-height:1.6; font-weight:700; color:var(--accent-deep); margin:8px 0 22px;}
+article h2{font-size:21px; color:var(--accent-deep); margin:38px 0 12px; padding-left:12px; border-left:4px solid var(--accent);}
+article p{font-size:15.5px; color:var(--ink-soft); margin-bottom:16px;}
+article ol, article ul{font-size:15.5px; color:var(--ink-soft); padding-left:24px; margin-bottom:16px;}
+article li{margin-bottom:8px;}
+.lead-box{background:var(--soft); border:1px solid var(--line); border-radius:var(--radius); padding:20px 24px; margin-bottom:28px;}
+.lead-box p{margin-bottom:0; font-size:15.5px; color:var(--ink);}
+details{border:1px solid var(--line); border-radius:var(--radius); padding:14px 20px; margin-bottom:12px;}
+details summary{font-weight:700; color:var(--accent-deep); cursor:pointer; font-size:15px;}
+details p{margin:10px 0 2px; font-size:14.5px;}
+.cta-box{background:var(--accent-pale); border-radius:var(--radius); padding:30px 28px; margin:40px 0 56px; text-align:center;}
+.cta-box h2{border:none; padding:0; text-align:center; font-size:20px; margin:0 0 10px;}
+.cta-box p{font-size:14.5px; margin-bottom:20px;}
+.btn{display:inline-block; background:var(--cta); color:var(--cta-ink); font-weight:700; text-decoration:none; border-radius:999px; padding:13px 30px; font-size:15px; box-shadow:0 6px 18px rgba(232,163,61,.35); margin:0 6px 10px;}
+.btn.ghost{background:#fff; color:var(--accent-deep); border:1px solid var(--accent-deep); box-shadow:none;}
+footer{border-top:1px solid var(--line); padding:26px 0 40px;}
+footer .wrap{max-width:920px;}
+footer p{font-size:12.5px; color:var(--sub);}
+@media (max-width:640px){ article h1{font-size:24px;} }
+</style>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="brand">
+<div class="en">MAN-TO-MAN AI STARTUP</div>
+<div class="jp">マンツーマンAIスタートアップ</div>
+</div>
+<nav class="gnav">
+<a href="../">ブログ一覧</a>
+<a href="../../">サービス紹介</a>
+<a class="hcta" href="../../#apply">無料相談30分</a>
+</nav>
+</div>
+</header>
+
+<div class="wrap">
+<article>
+<time datetime="2026-11-30">2026年11月30日</time>
+<h1>ChatGPTを会社で使い始める前に決めておく3つのルール</h1>
+
+<div class="lead-box">
+<p>会社で生成AIを使うとき、最初に必要なのは立派な規程ではありません。「入れてはいけない情報」「下書きと確定の線引き」「使うツールを決める」。この3つを決めておくだけで、現場の迷いはだいぶ減ります。</p>
+</div>
+
+<h2>なぜ「禁止」か「野放し」の両極端になりやすいのか</h2>
+<p>ルールがない会社では、慎重な人は怖くて使わず、大胆な人は個人のアカウントで仕事の情報を入れて使い始めます。危ないのは後者で、しかも会社からは見えません。だからこそ、全面禁止にする前に、使っていい範囲を決めるほうが現実的です。決め事があることで、使う人は安心して使えますし、会社も使い方を説明できます。</p>
+
+<h2>ルール1：入れてはいけない情報を決める</h2>
+<p>最低限、次の3種類は入力しない、と決めます。</p>
+<ul>
+<li>顧客の個人情報（氏名、連絡先、住所など）</li>
+<li>取引先から預かった未公開の情報（見積条件、図面、契約内容など）</li>
+<li>自社の未公開の数値（価格の原価、資金繰り、人事の情報など）</li>
+</ul>
+<p>「名前を伏せればいいのでは」と思うかもしれませんが、会社名や案件の特徴から推測できることもあります。迷ったら入れない、を原則にしておくのが安全です。下書きに必要な情報は、固有名詞を外した形に置き換えて渡す方法もあります。</p>
+
+<h2>ルール2：下書きはAI、確定は人、と線を引く</h2>
+<p>生成AIの文章は、そのまま送ると間違いや不自然な表現が混ざることがあります。そこで「AIが作るのは下書きまで。外に出す前には、必ず人が読んで直す」と決めます。見積の金額や納期のような数字は、特に人の確認を必須にします。この線引きがあるだけで、事故の多くは防げますし、「どこまで任せていいか」で現場が迷わなくなります。</p>
+
+<h2>ルール3：使うツールを決めて、バラバラにしない</h2>
+<p>社員が各自バラバラのツールを個人契約していると、使い方も情報の行き先も把握できません。会社として使うツールを1〜2個に決めて、契約とアカウントを会社側で管理します。新しいツールを使いたい人がいたら、勝手に始めるのではなく、相談してから追加する。これだけで、取引先から利用状況を聞かれたときにも答えられるようになります。</p>
+
+<h2>ルールはA4・1枚で十分です</h2>
+<p>この3つを、A4で1枚の文書にまとめて、全員が見られる場所に置きます。長い規程は読まれません。1枚なら、新しく入った人にもその場で渡せます。運用しながら、困ったことが出たら1行ずつ足していくくらいの軽さで始めるのがおすすめです。</p>
+
+<h2>よくある質問</h2>
+<details>
+<summary>無料版のChatGPTを会社で使っても大丈夫ですか</summary>
+<p>ツールの良し悪しより先に、入れる情報のルールが決まっているかが大事です。無料版・有料版を問わず、顧客の個人情報や未公開の数値は入れない、という線引きがあれば、多くの下書き作業には使えます。プランごとのデータの扱いは変わることがあるので、契約前に各サービスの公式の説明を確認してください。</p>
+</details>
+<details>
+<summary>ルールは文書にしたほうがいいですか</summary>
+<p>はい。A4で1枚でも構いません。「入れない情報」「確認してから送る場面」「使うツール」の3点を書いて全員が見られる場所に置くことで、判断が人によってぶれなくなります。</p>
+</details>
+<details>
+<summary>取引先から生成AIの利用について確認書が来たらどうすればいいですか</summary>
+<p>まず、自社で決めたルールと実際の使い方をそのまま答えられる状態にしておくことです。ルールが文書になっていれば、確認書への回答もぶれません。回答の書き方に迷う場合は、使い方の棚卸しから一緒に整理できます。</p>
+</details>
+
+<div class="cta-box">
+<h2>自社向けのルール作りから相談できます</h2>
+<p>マンツーマンAIスタートアップの無料相談（30分・オンライン）では、いまの使い方を聞きながら、自社向けのルールのたたき台を一緒に作ります。文書の形にするところまで含めて相談できます。</p>
+<a class="btn" href="https://calendar.app.google/JoQnLLhF2D88CKGD9" target="_blank" rel="noopener">無料相談の日程を選ぶ</a>
+<a class="btn ghost" href="https://lin.ee/qI0fzfv" target="_blank" rel="noopener">公式LINEで相談する</a>
+</div>
+
+</article>
+</div>
+
+<footer>
+<div class="wrap">
+<p>マンツーマンAIスタートアップ／運営：Seed Works Japan（個人事業主）<br>
+<a href="../">ブログ一覧へ</a>｜<a href="../../">サービス紹介ページへ</a></p>
+</div>
+</footer>
+</body>
+</html>

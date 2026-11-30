@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIツールを入れたのに社内で使われない、よくある3つの理由｜マンツーマンAIスタートアップ</title>
+<meta name="description" content="AIツールのアカウントを配ったのに社内で使われない。原因はツールの性能ではなく、入口が日常業務と離れている、使い方を決めずに配った、効果を測る物差しがない、という進め方の側にあります。3つの理由と直し方を整理しました。">
+<link rel="canonical" href="https://solederlego8-a11y.github.io/ai-startup/blog/ai-ga-tsukawarenai/">
+<meta property="og:title" content="AIツールを入れたのに社内で使われない、よくある3つの理由">
+<meta property="og:description" content="使われない原因はツールの性能ではなく、置き場所と決め事のほうにあります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://solederlego8-a11y.github.io/ai-startup/blog/ai-ga-tsukawarenai/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W02HK1VTYF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-W02HK1VTYF');
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "使われなくなったAIツールを立て直すことはできますか",
+   "acceptedAnswer": {"@type": "Answer", "text": "できます。ツールを変える前に、使う場面を1つに絞ることからやり直すのが近道です。「この作業のときはAIで下書きを作る」と決めて、小さな成功を先に作ると、他の場面にも広がりやすくなります。"}
+  },
+  {
+   "@type": "Question",
+   "name": "社員に使い方の研修は必要ですか",
+   "acceptedAnswer": {"@type": "Answer", "text": "大がかりな研修より、実際の業務を使った30分程度の練習のほうが効きます。自社の見積や返信文を題材にすると、その日から自分の仕事で使えるイメージが持てます。"}
+  },
+  {
+   "@type": "Question",
+   "name": "ツールの契約を解約したほうがいい場合はありますか",
+   "acceptedAnswer": {"@type": "Answer", "text": "使う場面を1つに絞っても、誰の業務にも合わない場合は、解約して選び直すほうがよいです。ただし判断の前に、「場面を決めて試したか」を確認してください。試さずに解約すると、次のツールでも同じことが起きます。"}
+  }
+ ]
+}
+</script>
+<style>
+:root{
+--base:#ffffff; --ink:#22262b; --ink-soft:#3d454e; --sub:#6b7684;
+--accent:#1d4e79; --accent-deep:#0f2f4d; --accent-pale:#eaf1f7;
+--cta:#e8a33d; --cta-ink:#241a00; --line:#e2e7ec; --soft:#f6f8fa;
+--radius:6px;
+--font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+--font-en:"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:var(--font); color:var(--ink); line-height:1.9; background:var(--base); -webkit-font-smoothing:antialiased;}
+.wrap{max-width:760px; margin:0 auto; padding:0 24px;}
+a{color:var(--accent);}
+header.site{border-bottom:1px solid var(--line);}
+header.site .wrap{max-width:920px; display:flex; align-items:center; justify-content:space-between; height:64px;}
+.brand .en{font-family:var(--font-en); font-size:10.5px; letter-spacing:.28em; color:var(--accent); font-weight:700;}
+.brand .jp{font-size:15.5px; font-weight:700; color:var(--accent-deep);}
+nav.gnav{display:flex; gap:22px; align-items:center;}
+nav.gnav a{font-size:13.5px; color:var(--ink-soft); text-decoration:none;}
+nav.gnav a.hcta{border:1px solid var(--accent-deep); color:var(--accent-deep); border-radius:999px; padding:6px 16px; font-weight:600;}
+article{padding:48px 0 8px;}
+article time{font-size:13px; color:var(--sub);}
+article h1{font-size:28px; line-height:1.6; font-weight:700; color:var(--accent-deep); margin:8px 0 22px;}
+article h2{font-size:21px; color:var(--accent-deep); margin:38px 0 12px; padding-left:12px; border-left:4px solid var(--accent);}
+article p{font-size:15.5px; color:var(--ink-soft); margin-bottom:16px;}
+article ol, article ul{font-size:15.5px; color:var(--ink-soft); padding-left:24px; margin-bottom:16px;}
+article li{margin-bottom:8px;}
+.lead-box{background:var(--soft); border:1px solid var(--line); border-radius:var(--radius); padding:20px 24px; margin-bottom:28px;}
+.lead-box p{margin-bottom:0; font-size:15.5px; color:var(--ink);}
+details{border:1px solid var(--line); border-radius:var(--radius); padding:14px 20px; margin-bottom:12px;}
+details summary{font-weight:700; color:var(--accent-deep); cursor:pointer; font-size:15px;}
+details p{margin:10px 0 2px; font-size:14.5px;}
+.cta-box{background:var(--accent-pale); border-radius:var(--radius); padding:30px 28px; margin:40px 0 56px; text-align:center;}
+.cta-box h2{border:none; padding:0; text-align:center; font-size:20px; margin:0 0 10px;}
+.cta-box p{font-size:14.5px; margin-bottom:20px;}
+.btn{display:inline-block; background:var(--cta); color:var(--cta-ink); font-weight:700; text-decoration:none; border-radius:999px; padding:13px 30px; font-size:15px; box-shadow:0 6px 18px rgba(232,163,61,.35); margin:0 6px 10px;}
+.btn.ghost{background:#fff; color:var(--accent-deep); border:1px solid var(--accent-deep); box-shadow:none;}
+footer{border-top:1px solid var(--line); padding:26px 0 40px;}
+footer .wrap{max-width:920px;}
+footer p{font-size:12.5px; color:var(--sub);}
+@media (max-width:640px){ article h1{font-size:24px;} }
+</style>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="brand">
+<div class="en">MAN-TO-MAN AI STARTUP</div>
+<div class="jp">マンツーマンAIスタートアップ</div>
+</div>
+<nav class="gnav">
+<a href="../">ブログ一覧</a>
+<a href="../../">サービス紹介</a>
+<a class="hcta" href="../../#apply">無料相談30分</a>
+</nav>
+</div>
+</header>
+
+<div class="wrap">
+<article>
+<time datetime="2026-11-30">2026年11月30日</time>
+<h1>AIツールを入れたのに社内で使われない、よくある3つの理由</h1>
+
+<div class="lead-box">
+<p>アカウントを配ったのに、数週間で誰も開かなくなっている。そういう会社は少なくありません。多くの場合、原因はツールの性能ではなく、進め方の側にあります。よくある理由は3つです。</p>
+</div>
+
+<h2>理由1：入口が、日常業務と離れた場所にある</h2>
+<p>AIを使うために「別の画面を開いて、別のやり方を思い出す」必要があると、忙しい日ほど後回しになります。人は楽なほうに戻るので、これは意志の問題ではありません。</p>
+<p>直し方は、AIを業務の流れの中に置くことです。たとえば「問い合わせ返信は、まずAIの下書きから始める」「会議のメモは、その場で要約まで作る」というように、いつもの手順の一部として組み込みます。入口が手順の中にあれば、使うかどうかを毎日判断しなくて済みます。</p>
+
+<h2>理由2：使い方を決めないまま配った</h2>
+<p>「便利だから使ってみて」という配り方は、一見自由でよさそうですが、受け取った側は「自分の仕事のどこに使えばいいのか」が分からないままになります。試しに1〜2回触って、ピンと来なければ終わりです。</p>
+<p>直し方は、使う場面を先に1つ決めることです。「見積の下書き」「返信文のたたき台」など、場面が決まれば、試す回数も増えますし、うまくいった例を他の人にも見せられます。場面を増やすのは、その後で十分です。</p>
+
+<h2>理由3：効果を測る物差しがない</h2>
+<p>「楽になった気がする」だけだと、忙しい時期に真っ先にやめる対象になります。逆に、「返信の下書きにかかる時間が、1件15分から5分になった」のように数字で言えると、続ける理由になりますし、経営側も次の投資を判断できます。</p>
+<p>測り方は難しくありません。始める前に、その作業に今どれくらい時間がかかっているかを1回だけ記録しておくことです。導入後に同じ作業を測れば、差が見えます。</p>
+
+<h2>立て直すなら、順番は「場面を1つ決める」から</h2>
+<p>すでに契約したツールがある場合でも、やることは同じです。ツールを変える前に、使う場面を1つに絞って2週間試す。小さくても「これは楽になった」という実感が1つできれば、他の場面への展開は格段に楽になります。逆に、場面を決めて試しても合わなければ、そのときに解約や選び直しを判断すれば十分です。</p>
+
+<h2>よくある質問</h2>
+<details>
+<summary>使われなくなったAIツールを立て直すことはできますか</summary>
+<p>できます。ツールを変える前に、使う場面を1つに絞ることからやり直すのが近道です。「この作業のときはAIで下書きを作る」と決めて、小さな成功を先に作ると、他の場面にも広がりやすくなります。</p>
+</details>
+<details>
+<summary>社員に使い方の研修は必要ですか</summary>
+<p>大がかりな研修より、実際の業務を使った30分程度の練習のほうが効きます。自社の見積や返信文を題材にすると、その日から自分の仕事で使えるイメージが持てます。</p>
+</details>
+<details>
+<summary>ツールの契約を解約したほうがいい場合はありますか</summary>
+<p>使う場面を1つに絞っても、誰の業務にも合わない場合は、解約して選び直すほうがよいです。ただし判断の前に、「場面を決めて試したか」を確認してください。試さずに解約すると、次のツールでも同じことが起きます。</p>
+</details>
+
+<div class="cta-box">
+<h2>「入れたのに使われていない」の立て直し相談</h2>
+<p>マンツーマンAIスタートアップの無料相談（30分・オンライン）では、いまの使い方を聞きながら、どの場面から立て直すのがよさそうかを整理します。ツールの売り込みはしません。</p>
+<a class="btn" href="https://calendar.app.google/JoQnLLhF2D88CKGD9" target="_blank" rel="noopener">無料相談の日程を選ぶ</a>
+<a class="btn ghost" href="https://lin.ee/qI0fzfv" target="_blank" rel="noopener">公式LINEで相談する</a>
+</div>
+
+</article>
+</div>
+
+<footer>
+<div class="wrap">
+<p>マンツーマンAIスタートアップ／運営：Seed Works Japan（個人事業主）<br>
+<a href="../">ブログ一覧へ</a>｜<a href="../../">サービス紹介ページへ</a></p>
+</div>
+</footer>
+</body>
+</html>
