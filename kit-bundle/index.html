@@ -19,7 +19,31 @@ td.price{white-space:nowrap;text-align:right}
 <style>body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.8;color:#222}
 h1{font-size:1.6em;line-height:1.4}h2{margin-top:2em;border-bottom:2px solid #0F4C81}
 .card{border:1px solid #ccc;border-radius:8px;padding:16px;margin:12px 0}.note{background:#f6f6f6;padding:12px;border-radius:6px;font-size:.92em}
-a{color:#0F4C81}</style></head><body>
+a{color:#0F4C81}</style><style id="better-ui-trial-20261201">
+/* better-ui / better-motion trial (2026-12-01): polish only, layout and wording unchanged */
+:root{
+  --shadow-border:0 0 0 1px oklch(0 0 0 / 0.06),0 1px 2px -1px oklch(0 0 0 / 0.06),0 2px 4px 0 oklch(0 0 0 / 0.04);
+  --shadow-border-hover:0 0 0 1px oklch(0 0 0 / 0.08),0 1px 2px -1px oklch(0 0 0 / 0.08),0 2px 4px 0 oklch(0 0 0 / 0.06);
+  --ease-out:cubic-bezier(0.2,0,0,1);
+}
+/* A: one radius value for cards (was 10px and 8px in two style blocks) */
+.card{border-radius:12px;box-shadow:var(--shadow-border)}
+.note{border-radius:8px}
+/* B: CTA feedback. transition names only what changes; press scale 0.96 / 150ms / ease-out */
+#bundle-order{transition:scale 150ms var(--ease-out),background-color 150ms var(--ease-out);-webkit-tap-highlight-color:transparent}
+#bundle-order:active{scale:0.96}
+/* A+B: hover only on hover-capable pointers */
+@media (hover:hover){
+  .card{transition:box-shadow 150ms var(--ease-out)}
+  .card:hover{box-shadow:var(--shadow-border-hover)}
+  #bundle-order:hover{background:#0B2A4A}
+}
+/* B: entrance is fade-in only (existing site spec), gated by reduced-motion */
+@media (prefers-reduced-motion:no-preference){
+  body{animation:kb-fade-in 300ms var(--ease-out) both}
+  @keyframes kb-fade-in{from{opacity:0}}
+}
+</style></head><body>
 <h1>制度対応キット全12点バンドル</h1>
 <p><strong>結論：総務の「そのうち対応」を、12点まとめて終わらせるセットです。単品合計 ¥118,680 のところ、バンドル価格 ¥49,800（税込・買い切り）。</strong>インボイス、178万円の壁、カスハラ、サイバー、ジギョケイ、生成AI利用確認書など、対応期限のある制度まわりの実務資料を一括で揃えます。いずれも「何を・いつまでに・どう用意するか」の手順書と、提出・交渉にそのまま使える様式・文例のセットです。専門家への依頼前に社内で準備を終えるための資料として制作しています。</p>
 <div class="card"><h2 style="margin-top:0">セット内容（全12点）</h2>
