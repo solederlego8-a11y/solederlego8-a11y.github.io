@@ -26,6 +26,9 @@ a{color:#0F4C81}</style><style id="better-ui-trial-20261201">
   --shadow-border-hover:0 0 0 1px oklch(0 0 0 / 0.08),0 1px 2px -1px oklch(0 0 0 / 0.08),0 2px 4px 0 oklch(0 0 0 / 0.06);
   --ease-out:cubic-bezier(0.2,0,0,1);
 }
+/* Fix 2026-12-01: design-system.css .price (hero price, fs-5xl/800) collides with the price table's td.price/th.price. Restore table sizing. */
+td.price{font-size:1em;font-weight:400;line-height:inherit}
+th.price{font-size:1em}
 /* A: one radius value for cards (was 10px and 8px in two style blocks) */
 .card{border-radius:12px;box-shadow:var(--shadow-border)}
 .note{border-radius:8px}
