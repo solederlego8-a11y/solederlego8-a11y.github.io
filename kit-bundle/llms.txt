@@ -1,0 +1,25 @@
+# 制度対応キット全12点バンドル
+
+> 対応期限のある制度まわりの手順書と様式・文例のセット全12点のバンドル販売ページ。単品合計¥118,680のところ、バンドル価格¥49,800（税込・買い切り）。運営：Seed Works Japan（編集部）。最終更新日：2026-12-02。
+
+## 主要ページ
+
+- [バンドル販売ページ](https://solederlego8-a11y.github.io/kit-bundle/)
+- [ブログ](https://solederlego8-a11y.github.io/kit-bundle/blog/)
+
+## 含まれるキット（単品ページ）
+
+- [ジギョケイ準備パック ¥29,800](https://solederlego8-a11y.github.io/jigyokei-pack/)
+- [生成AI確認書キット ¥14,800](https://solederlego8-a11y.github.io/ai-questionnaire-kit/)
+- [カスハラ対策キット ¥9,800](https://solederlego8-a11y.github.io/kasuhara-kit/)
+- [サイバー6か条キット ¥9,800](https://solederlego8-a11y.github.io/cyber-sme/)
+- [178万円の壁キット ¥4,980](https://solederlego8-a11y.github.io/yearend-178man/)
+- [安全衛生キット ¥4,980](https://solederlego8-a11y.github.io/anzen-eisei-kit/)
+- [インボイスキット ¥4,980](https://solederlego8-a11y.github.io/invoice-kit/)
+- [免税店リファンドキット ¥4,980](https://solederlego8-a11y.github.io/taxfree-refund/)
+- [価格転嫁交渉キット ¥4,980](https://solederlego8-a11y.github.io/kakaku-tenka/)
+- [宿泊税キット ¥4,980](https://solederlego8-a11y.github.io/shukuhakusei-kit/)
+
+## 記事
+
+- [制度対応キットは単品とバンドル、どちらが向くか](https://solederlego8-a11y.github.io/kit-bundle/blog/tanpin-vs-bundle.html)

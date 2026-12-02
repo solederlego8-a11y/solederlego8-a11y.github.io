@@ -1,0 +1,12 @@
+# 口コミ返信の軽量代行
+
+> Google口コミへの返信が追いつかない飲食・美容・整体・クリニック向けの返信代行。無料の「口コミ放置診断」で未返信件数を数え、返信サンプル3件を無料で作成する。本サービスは月7,980円・月20件まで、AI下書き＋人の最終確認つき、最低契約期間なし。運営：Seed Works Japan（編集部）。最終更新日：2026-12-02。
+
+## 主要ページ
+
+- [トップ／無料診断](https://solederlego8-a11y.github.io/review-reply/)
+- [ブログ](https://solederlego8-a11y.github.io/review-reply/blog/)
+
+## 記事
+
+- [Google口コミへの返信が必要な理由と、続く返信の型](https://solederlego8-a11y.github.io/review-reply/blog/kuchikomi-henshin-kata.html)

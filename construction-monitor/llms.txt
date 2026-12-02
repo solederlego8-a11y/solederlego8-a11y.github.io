@@ -1,0 +1,12 @@
+# 建設業の締切モニタリング
+
+> 建設業許可の更新、経営事項審査、決算変更届、助成金の計画届、安全衛生・労務の法改正など、建設会社の締切を一元管理し、毎月「今月やることリスト」をLINE・メールで届ける月額9,800円のモニタリングサービス。無料の「建設業 締切カレンダー2027」と3問診断から始められる。運営：Seed Works Japan（編集部）。最終更新日：2026-12-02。
+
+## 主要ページ
+
+- [トップ／申込](https://solederlego8-a11y.github.io/construction-monitor/)
+- [ブログ](https://solederlego8-a11y.github.io/construction-monitor/blog/)
+
+## 記事
+
+- [建設業の締切カレンダーで管理すべき5つの期限](https://solederlego8-a11y.github.io/construction-monitor/blog/shimekiri-calendar-5deadlines.html)
