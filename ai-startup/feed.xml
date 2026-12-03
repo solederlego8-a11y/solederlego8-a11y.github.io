@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>AIスタートアップ（小さな会社のAI導入ノート）</title>
+<link>https://solederlego8-a11y.github.io/ai-startup/</link>
+<description>小さな会社のAI導入を最初の90日でどう進めるか。マンツーマン支援の現場から、使われない理由と定着のコツを書いています。</description>
+<language>ja</language>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0900</lastBuildDate>
+<atom:link href="https://solederlego8-a11y.github.io/ai-startup/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>小さな会社のAI導入、何から始める？ 最初の一歩は「業務の棚卸し」です</title>
+<link>https://solederlego8-a11y.github.io/ai-startup/blog/ai-donyu-nani-kara/</link>
+<guid isPermaLink="true">https://solederlego8-a11y.github.io/ai-startup/blog/ai-donyu-nani-kara/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+<description>AI導入はツール選びから始めると失敗しやすくなります。最初にやるべきは、いまの業務を書き出す「業務の棚卸し」です。理由と具体的な進め方（書き出す・重い順に並べる・1件だけ試す）を、小さな会社向けに整理しました。</description>
+</item>
+<item>
+<title>AIツールを入れたのに社内で使われない、よくある3つの理由</title>
+<link>https://solederlego8-a11y.github.io/ai-startup/blog/ai-ga-tsukawarenai/</link>
+<guid isPermaLink="true">https://solederlego8-a11y.github.io/ai-startup/blog/ai-ga-tsukawarenai/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+<description>AIツールのアカウントを配ったのに社内で使われない。原因はツールの性能ではなく、入口が日常業務と離れている、使い方を決めずに配った、効果を測る物差しがない、という進め方の側にあります。3つの理由と直し方を整理しました。</description>
+</item>
+<item>
+<title>ChatGPTを会社で使い始める前に決めておく3つのルール</title>
+<link>https://solederlego8-a11y.github.io/ai-startup/blog/chatgpt-kaisha-rule/</link>
+<guid isPermaLink="true">https://solederlego8-a11y.github.io/ai-startup/blog/chatgpt-kaisha-rule/</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+<description>会社でChatGPTなどの生成AIを使い始める前に決めておく最低限のルールは3つです。入れてはいけない情報、下書きと確定の線引き、使うツールを決めること。禁止するより先に決め事を作る進め方を整理しました。</description>
+</item>
+</channel>
+</rss>
