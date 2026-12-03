@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生成AIの社内ルールはどう作る？中小企業のための策定手順と情報漏えい対策チェック項目｜マンツーマンAIスタートアップ</title>
+<meta name="description" content="生成AIの社内ルール作りで最初に決めるべきことは、ツールの許可・禁止の宣言ではなく、「どの情報を入力してよいか」の線引きです。結論を先にまとめると、策定手順は次の5ステップです。">
+<link rel="canonical" href="https://solederlego8-a11y.github.io/ai-startup/blog/seisei-ai-shanai-rule-tsukurikata/">
+<meta property="og:title" content="生成AIの社内ルールはどう作る？中小企業のための策定手順と情報漏えい対策チェック項目">
+<meta property="og:description" content="生成AIの社内ルール作りで最初に決めるべきことは、ツールの許可・禁止の宣言ではなく、「どの情報を入力してよいか」の線引きです。結論を先にまとめると、策定手順は次の5ステップです。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://solederlego8-a11y.github.io/ai-startup/blog/seisei-ai-shanai-rule-tsukurikata/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W02HK1VTYF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-W02HK1VTYF');
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "ルールを作る前に、社員がすでに個人で使い始めています。どうすればよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "まず利用実態を把握し、禁止で締め付けるのではなく、本記事の3段階分類で「入力してよい範囲」を示してください。すでに使われている業務があるなら、その用途を正式な利用範囲に取り込むほうが、見えない利用を減らせます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "無料プランのまま業務利用を続けてもよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "プランによって入力データの取り扱いが異なります。無料プランでは入力内容がサービス改善に利用される条件になっている場合があるため、顧客情報や社内文書を扱う業務では、データ取り扱い条件が明示された法人向けプランの利用を検討してください。判断材料は「有名かどうか」ではなく、そのプランの規約と設定です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "ルールはどのくらいの分量が適切ですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "最初はA4判1〜2枚で十分です。細かくしすぎると読まれず、現場で守られません。運用しながら、実際に迷ったケースを追記して育てていく進め方が現実的です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "生成AIの回答をそのまま顧客に送ってもよいですか？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "送らないでください。数値・固有名詞・約束ごとに関する記述は誤りが混ざる場合があります。対外文書は「AIは下書き、人間が確認して確定」が原則です。"
+   }
+  }
+ ]
+}
+</script>
+<style>
+:root{
+--base:#ffffff; --ink:#22262b; --ink-soft:#3d454e; --sub:#6b7684;
+--accent:#1d4e79; --accent-deep:#0f2f4d; --accent-pale:#eaf1f7;
+--cta:#e8a33d; --cta-ink:#241a00; --line:#e2e7ec; --soft:#f6f8fa;
+--radius:6px;
+--font:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+--font-en:"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:var(--font); color:var(--ink); line-height:1.9; background:var(--base); -webkit-font-smoothing:antialiased;}
+.wrap{max-width:760px; margin:0 auto; padding:0 24px;}
+a{color:var(--accent);}
+header.site{border-bottom:1px solid var(--line);}
+header.site .wrap{max-width:920px; display:flex; align-items:center; justify-content:space-between; height:64px;}
+.brand .en{font-family:var(--font-en); font-size:10.5px; letter-spacing:.28em; color:var(--accent); font-weight:700;}
+.brand .jp{font-size:15.5px; font-weight:700; color:var(--accent-deep);}
+nav.gnav{display:flex; gap:22px; align-items:center;}
+nav.gnav a{font-size:13.5px; color:var(--ink-soft); text-decoration:none;}
+nav.gnav a.hcta{border:1px solid var(--accent-deep); color:var(--accent-deep); border-radius:999px; padding:6px 16px; font-weight:600;}
+article{padding:48px 0 8px;}
+article time{font-size:13px; color:var(--sub);}
+article h1{font-size:28px; line-height:1.6; font-weight:700; color:var(--accent-deep); margin:8px 0 22px;}
+article h2{font-size:21px; color:var(--accent-deep); margin:38px 0 12px; padding-left:12px; border-left:4px solid var(--accent);}
+article p{font-size:15.5px; color:var(--ink-soft); margin-bottom:16px;}
+article ol, article ul{font-size:15.5px; color:var(--ink-soft); padding-left:24px; margin-bottom:16px;}
+article li{margin-bottom:8px;}
+.lead-box{background:var(--soft); border:1px solid var(--line); border-radius:var(--radius); padding:20px 24px; margin-bottom:28px;}
+.lead-box p{margin-bottom:0; font-size:15.5px; color:var(--ink);}
+details{border:1px solid var(--line); border-radius:var(--radius); padding:14px 20px; margin-bottom:12px;}
+details summary{font-weight:700; color:var(--accent-deep); cursor:pointer; font-size:15px;}
+details p{margin:10px 0 2px; font-size:14.5px;}
+.cta-box{background:var(--accent-pale); border-radius:var(--radius); padding:30px 28px; margin:40px 0 56px; text-align:center;}
+.cta-box h2{border:none; padding:0; text-align:center; font-size:20px; margin:0 0 10px;}
+.cta-box p{font-size:14.5px; margin-bottom:20px;}
+.btn{display:inline-block; background:var(--cta); color:var(--cta-ink); font-weight:700; text-decoration:none; border-radius:999px; padding:13px 30px; font-size:15px; box-shadow:0 6px 18px rgba(232,163,61,.35); margin:0 6px 10px;}
+.btn.ghost{background:#fff; color:var(--accent-deep); border:1px solid var(--accent-deep); box-shadow:none;}
+footer{border-top:1px solid var(--line); padding:26px 0 40px;}
+footer .wrap{max-width:920px;}
+footer p{font-size:12.5px; color:var(--sub);}
+@media (max-width:640px){ article h1{font-size:24px;} }
+</style>
+</head>
+<body>
+<header class="site">
+<div class="wrap">
+<div class="brand">
+<div class="en">MAN-TO-MAN AI STARTUP</div>
+<div class="jp">マンツーマンAIスタートアップ</div>
+</div>
+<nav class="gnav">
+<a href="../">ブログ一覧</a>
+<a href="../../">サービス紹介</a>
+<a class="hcta" href="../../#apply">無料相談30分</a>
+</nav>
+</div>
+</header>
+
+<div class="wrap">
+<article>
+<time datetime="2026-12-03">2026年12月3日</time>
+<h1>生成AIの社内ルールはどう作る？中小企業のための策定手順と情報漏えい対策チェック項目</h1>
+
+<figure><img src="diagram-article-1.png" alt="生成AI社内ルール策定の5ステップ" style="max-width:100%"></figure>
+
+<div class="lead-box">
+<p>生成AIの社内ルール作りで最初に決めるべきことは、ツールの許可・禁止の宣言ではなく、<strong>「どの情報を入力してよいか」の線引き</strong>です。結論を先にまとめると、策定手順は次の5ステップです。</p>
+<ol>
+<li>利用する生成AIサービスと、そのデータ取り扱い条件（入力データが学習に使われるかどうか）を確認する</li>
+<li>社内情報を「入力可」「条件付きで可」「入力禁止」の3段階に分類する</li>
+<li>利用範囲（誰が・どの業務で・どのツールを使うか）を決める</li>
+<li>出力の確認ルール（対外文書は人間が最終確認する等）を決める</li>
+<li>A4判1〜2枚程度の文書にまとめ、社員への説明とセットで運用を始める</li>
+</ol>
+<p>最初から分厚い規程集を作る必要はありません。IPA（情報処理推進機構）の「テキスト生成AIの導入・運用ガイドライン」でも、導入・運用プロセスの中で利活用ガイドラインの策定が位置づけられており、記載すべき項目が整理されています。本記事では、その考え方を中小企業の実務に落とし込み、情報漏えい対策のチェック項目まで具体化します。</p>
+</div>
+
+<h2>なぜ「ルールなしの利用」が中小企業で先に問題になるのか</h2>
+<p>生成AIの業務利用は、公式な導入決定の前に、社員個人の判断で始まっていることが少なくありません。ブラウザから無料で使えるサービスが多く、「会議メモの要約」「メール文案の作成」といった軽い用途から自然に広がるためです。</p>
+<p>問題は、利用そのものではなく<strong>入力される情報</strong>です。顧客名・見積金額・契約条件・未公表の企画内容などをそのまま貼り付けると、サービスの提供形態によっては、その情報が外部事業者のサーバーに送信・保存され、条件によってはサービス改善（学習）に利用される場合があります。総務省・経済産業省の「AI事業者ガイドライン」は、AIを利用する事業者側にも、データの取り扱いやリスクへの対応を求める指針を示しています。「知らなかった」では済まない領域だからこそ、使い始めた段階で最低限の線引きを作ることが先決です。</p>
+<p>逆に、リスクを理由に全面的に禁止してしまうと、業務での利用が「見えない利用（シャドー利用）」になり、管理できない状態のほうが危険になる場合があります。ルールの目的は、利用を止めることではなく、<strong>安全に使える範囲を明示すること</strong>にあります。</p>
+<h2>手順1：利用するサービスのデータ取り扱い条件を確認する</h2>
+<p>まず、社内で使う生成AIサービスを決め、その利用規約・プライバシーポリシーで次の点を確認します。</p>
+<ul>
+<li>入力したデータがAIの学習（モデル改善）に使われるかどうか</li>
+<li>学習利用を止める設定（オプトアウト、学習オフ設定等）があるか</li>
+<li>法人向けプランと個人向け（無料含む）プランで、データの取り扱いに違いがあるか</li>
+<li>入力データの保存期間と保存場所</li>
+<li>社員個人のアカウントでの利用を認めるか、会社管理のアカウントに統一するか</li>
+</ul>
+<p>同じサービスでも、無料プランと法人向けプランで入力データの扱いが異なることがあります。「有名なサービスだから大丈夫」ではなく、実際に使うプランの条件を確認することが手順の第一歩です。確認した内容は、ルール文書に「利用を認めるサービスとプラン」として明記します。</p>
+<h2>手順2：社内情報を3段階に分類する</h2>
+<p>次に、自社の情報を次の3段階に分類します。これがルールの核になります。</p>
+<table><thead><tr><th>区分</th><th>例</th><th>取り扱い</th></tr></thead><tbody><tr><td>入力可</td><td>公開済みの商品情報、自社Webサイトに掲載済みの内容、一般的な文案作成の相談</td><td>そのまま入力してよい</td></tr><tr><td>条件付きで可</td><td>会議メモ、社内報告書の下書き、個人名・社名を伏せた業務相談</td><td>顧客名・個人名・金額などの固有情報を除去してから入力</td></tr><tr><td>入力禁止</td><td>顧客の個人情報、契約書の全文、未公表の決算・人事情報、他社の機密情報、パスワード類</td><td>いかなる場合も入力しない</td></tr></tbody></table>
+<p>分類のコツは、完璧な一覧を作ろうとしないことです。現場が迷うのは境界のケースなので、「迷ったら一段上の区分として扱う」「判断できない場合は管理部門に確認する」という逃げ道をルールに書いておくほうが、実効性が上がります。</p>
+<p>情報セキュリティ全般の土台については、IPAの「中小企業の情報セキュリティ対策ガイドライン」が経営者編・実践編の形で段階的な対策を示しており、生成AIルールの前提となる社内の情報管理体制づくりの参考になります。</p>
+<h2>手順3：利用範囲と責任者を決める</h2>
+<p>情報の分類ができたら、利用範囲を決めます。</p>
+<ul>
+<li><strong>利用者</strong>：全社員か、特定部門・役職から始めるか</li>
+<li><strong>利用業務</strong>：文案作成、要約、翻訳、アイデア出しなど、認める用途の例示</li>
+<li><strong>利用ツール</strong>：会社が認めたサービス・プランのみか、個人利用をどこまで許容するか</li>
+<li><strong>責任者</strong>：ルールの改定、例外の判断、問い合わせ窓口を誰が担うか</li>
+</ul>
+<p>中小企業では、情シス専任がいないことも多いため、責任者は「管理部門の担当者＋経営層の承認」という形で十分です。大事なのは、現場が迷ったときに聞ける相手が決まっていることです。</p>
+<h2>手順4：出力（回答）の確認ルールを決める</h2>
+<p>生成AIの回答には、事実と異なる内容がもっともらしく含まれる場合があります（ハルシネーション）。そのため、入力のルールとセットで、出力側のルールも決めます。</p>
+<ul>
+<li>顧客・取引先へ送る文書は、必ず人間が内容を確認してから送る</li>
+<li>数値・日付・固有名詞は、元の資料と突き合わせて確認する</li>
+<li>法務・税務・労務など専門判断が必要な内容は、専門家の確認なしに確定しない</li>
+<li>生成AIが作成した文章・画像を対外公表する場合は、その旨の表示要否を含め、著作権・商標の観点で確認する</li>
+</ul>
+<p>AI事業者ガイドラインでも、AIの出力に対する人間の関与や確認の考え方が示されています。「AIが出した答えは下書きであり、確定は人間が行う」という原則を一行入れておくだけでも、現場の使い方は変わります。</p>
+<h2>手順5：文書化し、説明してから運用を始める</h2>
+<p>ここまでの内容を、A4判1〜2枚程度の文書にまとめます。盛り込む項目は次のとおりです。</p>
+<ol>
+<li>目的（何のために生成AIを使うのか）</li>
+<li>利用を認めるサービス・プラン</li>
+<li>入力してよい情報の3段階分類</li>
+<li>禁止事項（入力禁止情報、無断での対外送信など）</li>
+<li>出力の確認ルール</li>
+<li>事故・不安があった場合の連絡先</li>
+<li>ルールの見直し時期（サービス仕様は変わるため、半年〜1年ごとの見直しを明記）</li>
+</ol>
+<p>文書を作って終わりにせず、朝礼や社内会議で10分でも説明の機会を持つことが重要です。特に「入力禁止情報」の具体例は、自社の業務に即した例（見積書、顧客名簿、契約書など）で示すと伝わります。</p>
+<h2>情報漏えい対策チェック項目（そのまま使える確認リスト）</h2>
+<p>最後に、策定時に抜けやすいポイントをチェックリストにまとめます。</p>
+<ul>
+<li><input type="checkbox" disabled> 利用するサービスの「入力データが学習に使われるか」を規約・設定画面で確認した</li>
+<li><input type="checkbox" disabled> 学習利用を止める設定がある場合、その設定を有効化した</li>
+<li><input type="checkbox" disabled> 会社管理アカウントで利用する運用にした（個人アカウントの業務利用を放置していない）</li>
+<li><input type="checkbox" disabled> 顧客情報・個人情報を入力禁止と明記した</li>
+<li><input type="checkbox" disabled> 「固有情報を除去すれば入力可」の条件付き区分を用意した</li>
+<li><input type="checkbox" disabled> 対外文書は人間が最終確認するルールを入れた</li>
+<li><input type="checkbox" disabled> 著作権・商標の観点で、生成物の利用前確認を入れた</li>
+<li><input type="checkbox" disabled> 問い合わせ・例外判断の窓口担当者を決めた</li>
+<li><input type="checkbox" disabled> ルールの見直し時期を決めた（サービス仕様・規約は変更されるため）</li>
+<li><input type="checkbox" disabled> 社員への説明を実施した（文書の配布だけで終わらせていない）</li>
+</ul>
+<h2>出典</h2>
+<ul>
+<li>IPA（情報処理推進機構）「テキスト生成AIの導入・運用ガイドライン」（2024年7月）: <a href="https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003spo-att/f55m8k0000003svn.pdf?ct_p2056i86409db80a=1.1.365.DBke-whABvMR0-sH.365.DBke-whABvMR0-sH.DBke-whABvMR0-sH.null&amp;">https://www.ipa.go.jp/jinzai/ics/core_human_resource/final_project/2024/f55m8k0000003spo-att/f55m8k0000003svn.pdf?ct_p2056i86409db80a=1.1.365.DBke-whABvMR0-sH.365.DBke-whABvMR0-sH.DBke-whABvMR0-sH.null&amp;</a></li>
+<li>総務省・経済産業省「AI事業者ガイドライン（第1.0版）」を取りまとめました（経済産業省、2024年4月19日）: <a href="https://www.meti.go.JP/press/2024/04/20240419004/20240419004.html">https://www.meti.go.JP/press/2024/04/20240419004/20240419004.html</a></li>
+<li>IPA「中小企業の情報セキュリティ対策ガイドライン」: <a href="https://www.ipa.go.jp/security/guide/sme/about.html">https://www.ipa.go.jp/security/guide/sme/about.html</a></li>
+</ul>
+<h2>社内ルール作りを外部と一緒に進めたい方へ</h2>
+<p>「自社の情報の分類が難しい」「どのプランを選べばよいか判断できない」という場合は、AIスタートアップの無料相談をご利用ください。自社の業務内容と扱う情報の種類を伺ったうえで、ルール策定の進め方と優先順位を一緒に整理します。相談したからといって、その後の契約を前提とするものではありません。まずは現状の利用実態と不安な点を、そのままお聞かせください。</p>
+
+<h2>よくある質問（FAQ）</h2>
+<details>
+<summary>ルールを作る前に、社員がすでに個人で使い始めています。どうすればよいですか？</summary>
+<p>まず利用実態を把握し、禁止で締め付けるのではなく、本記事の3段階分類で「入力してよい範囲」を示してください。すでに使われている業務があるなら、その用途を正式な利用範囲に取り込むほうが、見えない利用を減らせます。</p>
+</details>
+<details>
+<summary>無料プランのまま業務利用を続けてもよいですか？</summary>
+<p>プランによって入力データの取り扱いが異なります。無料プランでは入力内容がサービス改善に利用される条件になっている場合があるため、顧客情報や社内文書を扱う業務では、データ取り扱い条件が明示された法人向けプランの利用を検討してください。判断材料は「有名かどうか」ではなく、そのプランの規約と設定です。</p>
+</details>
+<details>
+<summary>ルールはどのくらいの分量が適切ですか？</summary>
+<p>最初はA4判1〜2枚で十分です。細かくしすぎると読まれず、現場で守られません。運用しながら、実際に迷ったケースを追記して育てていく進め方が現実的です。</p>
+</details>
+<details>
+<summary>生成AIの回答をそのまま顧客に送ってもよいですか？</summary>
+<p>送らないでください。数値・固有名詞・約束ごとに関する記述は誤りが混ざる場合があります。対外文書は「AIは下書き、人間が確認して確定」が原則です。</p>
+</details>
+
+<div class="cta-box">
+<h2>自社向けのルール作りから相談できます</h2>
+<p>マンツーマンAIスタートアップの無料相談（30分・オンライン）では、いまの使い方を聞きながら、自社向けのルールのたたき台を一緒に作ります。文書の形にするところまで含めて相談できます。</p>
+<a class="btn" href="https://calendar.app.google/JoQnLLhF2D88CKGD9" target="_blank" rel="noopener">無料相談の日程を選ぶ</a>
+<a class="btn ghost" href="https://lin.ee/qI0fzfv" target="_blank" rel="noopener">公式LINEで相談する</a>
+</div>
+</article>
+</div>
+
+<footer>
+<div class="wrap">
+<p>マンツーマンAIスタートアップ／運営：Seed Works Japan（個人事業主）<br>
+<a href="../">ブログ一覧へ</a>｜<a href="../../">サービス紹介ページへ</a></p>
+</div>
+</footer>
+</body>
+</html>
