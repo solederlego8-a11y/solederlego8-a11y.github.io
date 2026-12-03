@@ -9,3 +9,4 @@
 
 - ブログ: https://solederlego8-a11y.github.io/ai-questionnaire-kit/blog/
 - 記事「取引先から生成AI利用確認書が届いたら、まず何を確認するか」: https://solederlego8-a11y.github.io/ai-questionnaire-kit/blog/ai-kakuninsho-kaitou.html
+- [生成AIの社内利用ガイドラインの作り方｜中小企業の実務手順｜生成AI利用確認書 回答キット ブログ](https://solederlego8-a11y.github.io/ai-questionnaire-kit/blog/genai-guideline-tsukurikata.html)

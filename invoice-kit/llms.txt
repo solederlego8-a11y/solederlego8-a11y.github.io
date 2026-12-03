@@ -15,3 +15,4 @@
 ## Blog
 - [ブログ｜小さな会社の2割特例終了対応キット](https://solederlego8-a11y.github.io/invoice-kit/blog/)
 - [2割特例が終わった後の選び方：3割特例・簡易課税・本則課税](https://solederlego8-a11y.github.io/invoice-kit/blog/niwari-tokurei-owari.html)
+- [インボイス制度への対応手順｜登録・請求書様式・経理処理のチェックリスト｜小さな会社の2割特例終了対応キット ブログ](https://solederlego8-a11y.github.io/invoice-kit/blog/invoice-taio-tejun.html)

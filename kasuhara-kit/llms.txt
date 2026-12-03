@@ -12,3 +12,4 @@
 - [ブログ｜小さな会社のカスハラ対策キット](https://solederlego8-a11y.github.io/kasuhara-kit/blog/)
 - [カスハラ対策は何から始める？小さな会社の最初の一歩｜カスハラ対策キット ブログ](https://solederlego8-a11y.github.io/kasuhara-kit/blog/kasuhara-hajimekata.html)
 - [カスハラの相談を受けた後はどうする？事実確認から再発防止までの手順](https://solederlego8-a11y.github.io/kasuhara-kit/blog/kasuhara-soudan-ato-taiou.html)
+- [カスタマーハラスメント対策の企業義務化と中小企業の対応手順｜対象・施行時期・やることリスト｜カスハラ対策キット ブログ](https://solederlego8-a11y.github.io/kasuhara-kit/blog/kasuhara-gimuka-taiou.html)
