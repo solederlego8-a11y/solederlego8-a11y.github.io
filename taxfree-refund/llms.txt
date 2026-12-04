@@ -13,3 +13,5 @@
 - [ブログ｜小さな免税店のリファンド方式対応キット](https://solederlego8-a11y.github.io/taxfree-refund/blog/)
 - [リファンド方式で何が変わったか：廃止された4要件と残るルール](https://solederlego8-a11y.github.io/taxfree-refund/blog/refund-houshiki-henkou.html)
 - [免税店 許可 手続き｜輸出物品販売場の許可取得の要件と流れを公式情報で解説｜小さな免税店のリファンド方式対応キット ブログ](https://solederlego8-a11y.github.io/taxfree-refund/blog/menzeiten-kyoka-tetsuzuki.html)
+- [免税 販売 手順｜パスポート確認から購入記録情報の送信まで、店頭実務の流れを解説｜小さな免税店のリファンド方式対応キット ブログ](https://solederlego8-a11y.github.io/taxfree-refund/blog/menzei-hanbai-tejun.html)
+- [免税制度 改正 事業者 準備｜リファンド方式への移行と事業者が済ませておくべき対応を公式発表ベースで整理｜小さな免税店のリファンド方式対応キット ブログ](https://solederlego8-a11y.github.io/taxfree-refund/blog/menzei-kaisei-refund.html)

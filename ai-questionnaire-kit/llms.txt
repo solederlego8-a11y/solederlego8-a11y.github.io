@@ -10,3 +10,5 @@
 - ブログ: https://solederlego8-a11y.github.io/ai-questionnaire-kit/blog/
 - 記事「取引先から生成AI利用確認書が届いたら、まず何を確認するか」: https://solederlego8-a11y.github.io/ai-questionnaire-kit/blog/ai-kakuninsho-kaitou.html
 - [生成AIの社内利用ガイドラインの作り方｜中小企業の実務手順｜生成AI利用確認書 回答キット ブログ](https://solederlego8-a11y.github.io/ai-questionnaire-kit/blog/genai-guideline-tsukurikata.html)
+- [生成AIへの個人情報・機密情報の入力ルール｜注意喚起に基づく実務整理｜生成AI利用確認書 回答キット ブログ](https://solederlego8-a11y.github.io/ai-questionnaire-kit/blog/genai-kojinjoho-input.html)
+- [AI生成物の著作権チェックの実務ポイント｜文化庁の考え方に基づいて｜生成AI利用確認書 回答キット ブログ](https://solederlego8-a11y.github.io/ai-questionnaire-kit/blog/ai-seiseibutsu-chosakuken.html)

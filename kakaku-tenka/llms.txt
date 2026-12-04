@@ -13,3 +13,5 @@
 - [ブログ｜小さな会社の価格転嫁交渉キット](https://solederlego8-a11y.github.io/kakaku-tenka/blog/)
 - [取適法で何が変わったか：協議に応じない一方的な代金決定の禁止](https://solederlego8-a11y.github.io/kakaku-tenka/blog/tekiseihou-kyougi.html)
 - [価格転嫁の交渉の進め方｜原価資料の作り方と申出の手順｜小さな会社の価格転嫁交渉キット ブログ](https://solederlego8-a11y.github.io/kakaku-tenka/blog/kakaku-tenka-kousho.html)
+- [価格交渉で知っておくべき制度のルール｜下請法と優越的地位の観点から｜小さな会社の価格転嫁交渉キット ブログ](https://solederlego8-a11y.github.io/kakaku-tenka/blog/kakaku-kosho-seido-rule.html)
+- [価格転嫁の社内準備｜コストの見える化チェックリスト｜小さな会社の価格転嫁交渉キット ブログ](https://solederlego8-a11y.github.io/kakaku-tenka/blog/kakaku-tenka-shanai-junbi.html)

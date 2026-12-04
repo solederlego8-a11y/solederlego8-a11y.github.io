@@ -11,3 +11,5 @@
 
 - [建設業の締切カレンダーで管理すべき5つの期限](https://solederlego8-a11y.github.io/construction-monitor/blog/shimekiri-calendar-5deadlines.html)
 - [建設業の労働時間管理の方法｜2024年問題以降、中小建設業者が現場で実践すべき上限規制への対応｜建設モニタリング ブログ](https://solederlego8-a11y.github.io/construction-monitor/blog/roudou-jikan-kanri.html)
+- [施工体制台帳の作成義務と対象工事の確認手順｜金額は「下請契約の総額」で判断する｜建設モニタリング ブログ](https://solederlego8-a11y.github.io/construction-monitor/blog/sekou-taisei-daicho.html)
+- [建設業許可の更新手続きと費用・期限管理の方法｜5年・30日前・5万円を落とさないために｜建設モニタリング ブログ](https://solederlego8-a11y.github.io/construction-monitor/blog/kensetsu-kyoka-koshin.html)

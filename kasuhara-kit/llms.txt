@@ -13,3 +13,5 @@
 - [カスハラ対策は何から始める？小さな会社の最初の一歩｜カスハラ対策キット ブログ](https://solederlego8-a11y.github.io/kasuhara-kit/blog/kasuhara-hajimekata.html)
 - [カスハラの相談を受けた後はどうする？事実確認から再発防止までの手順](https://solederlego8-a11y.github.io/kasuhara-kit/blog/kasuhara-soudan-ato-taiou.html)
 - [カスタマーハラスメント対策の企業義務化と中小企業の対応手順｜対象・施行時期・やることリスト｜カスハラ対策キット ブログ](https://solederlego8-a11y.github.io/kasuhara-kit/blog/kasuhara-gimuka-taiou.html)
+- [カスハラ対応マニュアルの作り方｜現場フローと記録の残し方を型で解説｜カスハラ対策キット ブログ](https://solederlego8-a11y.github.io/kasuhara-kit/blog/kasuhara-manual-tsukurikata.html)
+- [カスハラ対策の体制整備のやり方｜相談窓口・研修・就業規則への反映を解説｜カスハラ対策キット ブログ](https://solederlego8-a11y.github.io/kasuhara-kit/blog/kasuhara-taisei-seibi.html)

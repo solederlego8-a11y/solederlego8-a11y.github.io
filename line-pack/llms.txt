@@ -8,3 +8,5 @@
 
 ## Purchase
 - 小さな店のLINE公式アカウント構築パック ¥9,800（買い切り・月額更新¥980は任意）販売中： https://buy.stripe.com/5kQaEX7tT1kL9ez4fB18c0c
+- [公式LINEの配信ルールとブロック回避の運用チェック｜ガイドライン準拠の実務ポイント｜LINE構築パック ブログ](https://solederlego8-a11y.github.io/line-pack/blog/line-haishin-rule.html)
+- [公式LINEの応対マニュアルの作り方｜あいさつ・自動応答・有人切替の設計手順｜LINE構築パック ブログ](https://solederlego8-a11y.github.io/line-pack/blog/line-otai-manual.html)

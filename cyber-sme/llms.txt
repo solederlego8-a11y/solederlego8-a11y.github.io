@@ -14,3 +14,5 @@
 - [SCS評価制度 ★3 取得準備パック（販売ページ）](https://solederlego8-a11y.github.io/cyber-sme/scs.html)
 - [バックアップは「戻せるか」が本番｜中小企業の復旧テストの進め方](https://solederlego8-a11y.github.io/cyber-sme/blog/backup-fukkyu-test.html)
 - [中小企業のサイバーセキュリティ対策の始め方｜SECURITY ACTIONの手順で迷わず進める｜6か条実装キット ブログ](https://solederlego8-a11y.github.io/cyber-sme/blog/security-action-tejun.html)
+- [ランサムウェア対策の基本設定とバックアップ運用｜中小企業が今日からできるやり方を解説｜6か条実装キット ブログ](https://solederlego8-a11y.github.io/cyber-sme/blog/ransomware-taisaku-kihon.html)
+- [取引先から求められるセキュリティ対策の確認項目と回答の準備｜中小企業が慌てないための進め方｜6か条実装キット ブログ](https://solederlego8-a11y.github.io/cyber-sme/blog/security-kakunin-kaito.html)

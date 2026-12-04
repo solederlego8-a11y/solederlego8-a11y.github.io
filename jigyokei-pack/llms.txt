@@ -8,3 +8,5 @@
 - [ブログ｜ジギョケイ取得準備パック](https://solederlego8-a11y.github.io/jigyokei-pack/blog/)
 - [ジギョケイの認定申請、締切から逆算すると自分の期限日はいつか](https://solederlego8-a11y.github.io/jigyokei-pack/blog/jigyokei-shinsei-kigen.html)
 - [事業継続力強化計画の認定制度とは｜申請の進め方を中小企業向けに解説｜ジギョケイ取得準備パック ブログ](https://solederlego8-a11y.github.io/jigyokei-pack/blog/jigyokei-nintei-seido.html)
+- [BCP策定の手順｜中小企業が押さえる最小構成と進め方｜ジギョケイ取得準備パック ブログ](https://solederlego8-a11y.github.io/jigyokei-pack/blog/bcp-sakutei-tejun.html)
+- [事業継続力強化計画の認定メリット｜税制・補助金・低利融資を公式情報で整理｜ジギョケイ取得準備パック ブログ](https://solederlego8-a11y.github.io/jigyokei-pack/blog/jigyokei-nintei-merit.html)

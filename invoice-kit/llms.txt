@@ -16,3 +16,5 @@
 - [ブログ｜小さな会社の2割特例終了対応キット](https://solederlego8-a11y.github.io/invoice-kit/blog/)
 - [2割特例が終わった後の選び方：3割特例・簡易課税・本則課税](https://solederlego8-a11y.github.io/invoice-kit/blog/niwari-tokurei-owari.html)
 - [インボイス制度への対応手順｜登録・請求書様式・経理処理のチェックリスト｜小さな会社の2割特例終了対応キット ブログ](https://solederlego8-a11y.github.io/invoice-kit/blog/invoice-taio-tejun.html)
+- [免税事業者がインボイス登録するかどうかの判断ポイント｜取引先との関係と経過措置から考える｜小さな会社の2割特例終了対応キット ブログ](https://solederlego8-a11y.github.io/invoice-kit/blog/menzei-jigyosha-invoice-handan.html)
+- [インボイスの記載事項と返還インボイスの実務｜返品・値引きのときに発行すべき書類｜小さな会社の2割特例終了対応キット ブログ](https://solederlego8-a11y.github.io/invoice-kit/blog/invoice-kisaijiko-henkan.html)

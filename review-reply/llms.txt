@@ -11,3 +11,5 @@
 
 - [Google口コミへの返信が必要な理由と、続く返信の型](https://solederlego8-a11y.github.io/review-reply/blog/kuchikomi-henshin-kata.html)
 - [Google口コミへの返信の書き方｜好印象な例文の型と低評価への返し方｜口コミ返信 ブログ](https://solederlego8-a11y.github.io/review-reply/blog/google-kuchikomi-henshin.html)
+- [口コミ返信を外注・代行に頼む場合の費用と考え方|料金の内訳と後悔しない選び方｜口コミ返信 ブログ](https://solederlego8-a11y.github.io/review-reply/blog/kuchikomi-henshin-gaichu.html)
+- [誹謗中傷口コミへの対応手順|削除申請の正規ルートと、やってはいけないこと｜口コミ返信 ブログ](https://solederlego8-a11y.github.io/review-reply/blog/hibochusho-kuchikomi-taio.html)

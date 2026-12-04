@@ -13,3 +13,5 @@
 - [ブログ｜178万円の壁・年末調整対応キット](https://solederlego8-a11y.github.io/yearend-178man/blog/)
 - [年末調整の扶養判定は2つの基準で見る｜税の136万円と社会保険の130万円](https://solederlego8-a11y.github.io/yearend-178man/blog/nenmatsu-fuyou-hantei.html)
 - [178万円の壁とは何か｜対象者と施行時期の現状を、令和8年分の公式数字で整理する｜178万円の壁キット ブログ](https://solederlego8-a11y.github.io/yearend-178man/blog/178man-kabe-itsukara.html)
+- [年収の壁の計算方法｜178万円・配偶者控除・扶養・社会保険の壁は「引くもの」が違います｜178万円の壁キット ブログ](https://solederlego8-a11y.github.io/yearend-178man/blog/nenshu-kabe-keisan.html)
+- [178万円の壁で事業主がやること｜給与計算と年末調整への影響、令和8年分の準備手順｜178万円の壁キット ブログ](https://solederlego8-a11y.github.io/yearend-178man/blog/178man-jigyosha-taio.html)
