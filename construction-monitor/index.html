@@ -171,6 +171,14 @@ footer{background:#fff}
 @media(max-width:900px){.hero .cta-row{flex-wrap:wrap}}
 @media(max-width:760px){.brand .en{display:none}.hcta{white-space:nowrap;padding:10px 14px;font-size:13px}header.site .wrap{height:56px}}
 section{padding:60px 0}
+
+/* bugfix 2026-12-17: price CTA text color + mobile table overflow (appearance only) */
+.price-box a.btn-cta{color:#1c1602}
+@media(max-width:760px){
+  table.cal{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+  table.cal th,table.cal td{min-width:110px}
+  table.cal th:first-child,table.cal td:first-child{min-width:84px}
+}
 </style>
 <script type="text/javascript">
 (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
