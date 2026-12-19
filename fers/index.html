@@ -100,7 +100,7 @@ code{background:var(--accent-pale); padding:0 .25rem}
 <body>
 <header class="site"><div class="wrap">
 <div class="brand"><div class="en">FERS ANNUITY CALCULATOR</div><div class="jp">Free Estimate Tool</div></div>
-<a class="hcta" href="#calc">Calculate</a>
+<a class="hcta" href="#calc">Calculate</a> <a href="#how">How it works</a> <a href="#examples">Examples</a> <a href="#sources">Sources</a>
 </div></header>
 <main>
 <div class="hero"><div class="wrap">
@@ -165,7 +165,7 @@ every step of the math.</p>
 
 <div id="results" hidden></div>
 
-<h2>How the calculation works</h2>
+<h2 id="how">How the calculation works</h2>
 <p>The basic FERS annuity formula is:</p>
 <p><code>Annuity = High-3 average salary × factor × years of creditable service</code></p>
 <table>
@@ -176,17 +176,17 @@ every step of the math.</p>
   <tr><td>Survivor election</td><td>Electing a 50% survivor benefit reduces your own annuity by 10%; a 25% survivor benefit reduces it by 5%. The survivor benefit is 50% (or 25%) of the annuity before your own survivor reduction but after any MRA+10 reduction.</td></tr>
 </table>
 
-<h2>Sources</h2>
+<h2 id="sources">Sources</h2>
 <ul class="src">
-  <li>U.S. Office of Personnel Management, <em>CSRS and FERS Handbook</em>, Chapter 50 — computation of annuity, including Chart 2 (Sick Leave Chart, 2,087 hours) used for the sick-leave conversion.</li>
-  <li>OPM, FERS retirement eligibility and annuity computation guidance (opm.gov) — 1.0% / 1.1% factors, MRA+10 reduction of 5% per year (5/12% per month), survivor election reductions of 10% / 5%.</li>
+  <li>U.S. Office of Personnel Management, <a href="https://www.opm.gov/retirement-center/publications-forms/csrsfers-handbook/c050.pdf"><em>CSRS and FERS Handbook</em>, Chapter 50 (PDF)</a> — computation of annuity, including Chart 2 (Sick Leave Chart, 2,087 hours) used for the sick-leave conversion.</li>
+  <li>OPM, <a href="https://www.opm.gov/retirement-center/fers-information/computation/">FERS annuity computation guidance (opm.gov)</a> — 1.0% / 1.1% factors, MRA+10 reduction of 5% per year (5/12% per month), survivor election reductions of 10% / 5%.</li>
   <li>OPM Benefits Administration Letter 18-103 — position on crediting sick leave toward the 20 years required for the 1.1% factor at age 62. <em>Note: this tool follows the BAL 18-103 position (sick leave counts). We have verified this against three agreeing secondary summaries but have not yet re-verified the original letter text; when this point is what qualifies you for 1.1%, the result is flagged on screen.</em></li>
 </ul>
 <p class="src">Worked examples published by NARFE and in OPM's handbook were used to cross-check
 this calculator's arithmetic during development. No third-party calculator's numbers are copied:
 several popular calculators were found to disagree with the handbook method during testing.</p>
 
-<h2>Worked examples</h2>
+<h2 id="examples">Worked examples</h2>
 
 <div class="example fade">
   <h3>Example 1 — Age 62, 30 years, 50% survivor election</h3>
