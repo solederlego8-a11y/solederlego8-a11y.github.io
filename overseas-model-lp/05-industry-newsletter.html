@@ -407,11 +407,38 @@ footer .brand span{color:#f2b27a}
 <section id="form"><div class="wrap">
 <h2>無料版ニュースレターの申込</h2>
 <p class="sec-lead">入力は2分ほどです。診断の結果は、レポートの形でお渡しします。</p>
+
+<style>
+.trust-box{background:#f2f8f7;border:1.5px solid #0e7c7b;border-radius:18px;padding:26px;margin:0 0 24px}
+.trust-box h3{margin:0 0 6px;font-size:20px;color:#0b2a4a}
+.trust-box .meta{font-size:16px;font-weight:700;color:#0e7c7b;margin:0 0 18px}
+.trust-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch}
+.trust-step{background:#fff;border:1px solid #cfe3e1;border-radius:14px;padding:16px;text-align:center}
+.trust-step svg{width:34px;height:34px;stroke:#0e7c7b;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.trust-step strong{display:block;margin:8px 0 4px;color:#0b2a4a}
+.trust-step span{font-size:13.5px;line-height:1.6;color:#42566b}
+.trust-arrow{align-self:center;color:#0e7c7b;font-weight:900;font-size:20px}
+.trust-after{margin:18px 0 0;padding:14px 16px;background:#fff;border-radius:12px;font-size:14.5px;line-height:1.8;color:#24384f}
+.trust-after b{color:#0b2a4a}
+@media(max-width:640px){.trust-flow{grid-template-columns:1fr}.trust-arrow{transform:rotate(90deg);justify-self:center}}
+</style>
+<div class="trust-box" aria-label="入力情報の扱い">
+<h3>入力情報の扱い</h3>
+<p class="meta">預かるのは金庫の鍵ではなく、目録だけです。</p>
+<div class="trust-flow">
+<div class="trust-step"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><strong>1. 申込</strong><span>必須は会社名・屋号とメールアドレスだけです。お名前と電話番号は任意です。</span></div>
+<div class="trust-arrow" aria-hidden="true">→</div>
+<div class="trust-step"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><strong>2. 診断にのみ使用</strong><span>入力内容は、無料診断の実施と、そのご連絡にのみ使います。</span></div>
+<div class="trust-arrow" aria-hidden="true">→</div>
+<div class="trust-step"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.4"/></svg><strong>3. 第三者へ渡しません</strong><span>入力内容を第三者に販売・共有することはありません（送信にはフォーム送信サービスFormSubmitを利用します）。電話番号を営業電話に使うこともありません。</span></div>
+</div>
+<p class="trust-after"><b>申込後の流れ：</b>受付後、メールでご連絡し、お渡し時期の目安をお伝えします。診断結果だけ見て終わりでも構いません。有料サービスへの移行は、内容をご確認いただいてからご判断ください。運営者情報と個人情報の扱いは<a href="trust.html">運営者情報・プライバシーポリシー</a>にまとめています。</p>
+</div>
 <div class="form-box">
 <form id="diag-form" novalidate>
 <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
 <div class="form-grid">
-<label>お名前<input type="text" name="name" autocomplete="name" placeholder="例）山田 太郎" required></label>
+<label>お名前（任意）<input type="text" name="name" autocomplete="name" placeholder="例）山田 太郎"></label>
 <label>会社名・屋号<input type="text" name="company" autocomplete="organization" placeholder="例）山田設備" required></label>
 <label>メールアドレス<input type="email" name="email" autocomplete="email" placeholder="例）info@example.co.jp" required></label>
 <label>電話番号（任意）<input type="tel" name="tel" autocomplete="tel" placeholder="例）090-0000-0000"></label>
@@ -445,6 +472,7 @@ footer .brand span{color:#f2b27a}
 <p>業種特化ニュースレター｜無料版ニュースレター（無料）／14日モニター／月単位解約</p>
 <p style="margin-top:8px;opacity:.8">掲載のグラフ・レポート画面はすべてイメージで、実績の数字ではありません。</p>
 <p style="margin-top:8px"><a href="index.html">無料診断の一覧</a></p>
+<p>運営：無料診断ラボ｜連絡先：<a href="mailto:naoren.38@gmail.com">naoren.38@gmail.com</a>｜<a href="trust.html">運営者情報・プライバシーポリシー</a></p>
 </div></footer>
 <script>
 (function(){document.querySelectorAll('.bar i[data-w],.chart .fill[data-w]').forEach(function(b){requestAnimationFrame(function(){b.style.width=b.dataset.w+'%';});});})();
@@ -470,7 +498,7 @@ var f=document.getElementById('diag-form');
   fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(payload)})
   .then(function(r){return r.json();})
   .then(function(d){clearTimeout(slow);
-    if(d&&(d.success===true||d.success==='true')){m.textContent='申し込みを受け付けました。内容を確認のうえ、担当者より営業日2日以内にご連絡します。';m.style.display='block';f.reset();}
+    if(d&&(d.success===true||d.success==='true')){m.textContent='申し込みを受け付けました。受付後、メールでご連絡し、お渡し時期の目安をお伝えします。';m.style.display='block';f.reset();}
     else{throw new Error('send failed');}
     if(btn){btn.disabled=false;btn.textContent=orig;}
     m.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});})
